@@ -616,3 +616,29 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
  .hero h1{max-width:100%!important}
  .hero-text{max-width:100%!important}
 }
+
+
+/* Full-bleed hero artwork: extend the mountain image to the viewport edges */
+.hero.section-wrap{
+  overflow:visible!important;
+  border-radius:0!important;
+}
+.hero-background-image{
+  left:50%!important;
+  width:100vw!important;
+  max-width:none!important;
+  transform:translateX(-50%)!important;
+  border-radius:0!important;
+  object-fit:cover!important;
+  object-position:68% center!important;
+}
+.hero:before{
+  left:50%!important;
+  width:100vw!important;
+  transform:translateX(-50%)!important;
+  border-radius:0!important;
+}
+@media(max-width:760px){
+  .hero-background-image{object-position:66% center!important;border-radius:0!important;}
+  .hero:before{border-radius:0!important;}
+}
