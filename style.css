@@ -538,3 +538,35 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
  .hero-mountain-visual .visual-caption{left:5%;right:5%;font-size:7px}
 }
 @media(prefers-reduced-motion:reduce){.hero-mountain-art{animation:none!important}}
+
+
+/* Hero: use the uploaded original mountain image, no drawn SVG or animation */
+.hero-mountain-visual{
+  height:clamp(360px,42vw,540px)!important;
+  min-width:0!important;
+  overflow:hidden!important;
+  display:block!important;
+  position:relative!important;
+  border-radius:24px;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+.hero-mountain-visual:before{content:none!important;display:none!important}
+.hero-mountain-art{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  position:static!important;
+  transform:none!important;
+  filter:none!important;
+  border-radius:24px;
+  animation:none!important;
+}
+.hero-mountain-visual .visual-caption{display:none!important}
+@media(max-width:760px){
+  .hero-mountain-visual{height:clamp(230px,64vw,330px)!important;margin-top:4px!important;border-radius:18px}
+  .hero-mountain-art{width:100%!important;height:100%!important;max-width:100%!important;transform:none!important;border-radius:18px}
+}
