@@ -428,3 +428,93 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 @media(prefers-reduced-motion:reduce){
  .hero-title-main,.hero-title-accent,.hero .eyebrow,.hero .hero-text,.hero .hero-points>div,.hero .eyebrow-dot{animation:none!important}
 }
+
+
+/* HERO 3D EMBLEM — rebuilt centerpiece, not just a flat glass card */
+.hero-visual{perspective:1200px;overflow:visible}
+.hero-visual .visual-grid{opacity:.16;transform:perspective(700px) rotateX(62deg) scale(1.35);transform-origin:center 80%}
+.hero-visual .glass-cube{
+ width:clamp(230px,24vw,310px)!important;height:clamp(275px,29vw,355px)!important;
+ transform-style:preserve-3d!important;
+ animation:levelEmblemFloat 7.5s ease-in-out infinite!important;
+ transform:perspective(1100px) rotateY(-20deg) rotateX(8deg)!important;
+ filter:drop-shadow(0 28px 40px #0008) drop-shadow(0 0 28px #d8004930);
+}
+.hero-visual .cube-front{
+ border:1px solid #ff9abf88!important;
+ border-radius:30px!important;
+ background:linear-gradient(145deg,#ffffff20 0%,#e82b681c 22%,#400b247a 68%,#ff2c6417 100%)!important;
+ box-shadow:inset 0 0 45px #ff5c971f,inset 0 0 8px #ffffff20,0 0 55px #d000482d!important;
+ transform:translateZ(16px);
+}
+.hero-visual .cube-front:before{
+ inset:12px!important;border-radius:22px!important;
+ border:1px solid #ffb3cf35!important;
+ box-shadow:inset 0 0 24px #ff2d6a12;
+}
+.hero-visual .cube-front:after{
+ content:"";position:absolute;inset:0;border-radius:30px;pointer-events:none;
+ background:linear-gradient(115deg,transparent 25%,#ffffff16 37%,transparent 49%),linear-gradient(180deg,#ffffff0b,transparent 35%,#f4004c15);
+}
+.hero-visual .cube-front img{
+ width:clamp(105px,10vw,140px)!important;height:auto!important;
+ filter:brightness(1.55) saturate(1.7) drop-shadow(0 0 2px #ff477e) drop-shadow(2px 3px 0 #7b0028) drop-shadow(4px 6px 0 #57001d) drop-shadow(0 0 24px #ff174f88)!important;
+ transform:translateZ(24px);
+}
+.hero-visual .cube-front span{
+ font-size:clamp(30px,3vw,39px)!important;letter-spacing:.09em!important;
+ text-shadow:0 1px 0 #ffffff35,0 4px 0 #5a1028,0 0 20px #ff477e45;
+ transform:translateZ(20px);
+}
+.hero-visual .cube-front small{color:#f4c6d5!important;text-shadow:0 0 12px #ff477e35;transform:translateZ(18px)}
+.hero-visual .cube-side{
+ inset:12px -25px -12px 25px!important;border-radius:28px!important;
+ background:linear-gradient(145deg,#ff356c65,#59001f 55%,#1a0610)!important;
+ border:1px solid #ff4d845e!important;
+ transform:translateZ(-5px) skewY(-7deg)!important;
+ box-shadow:inset -14px 0 28px #ff174f22,12px 20px 40px #0005;
+}
+.hero-visual .halo-one{width:clamp(360px,38vw,490px);height:clamp(210px,22vw,280px);border-color:#ff3b7655;box-shadow:0 0 85px #ff174f20,inset 0 0 55px #ff174f15}
+.hero-visual .halo-two{width:clamp(300px,31vw,400px);height:clamp(170px,18vw,230px);border-color:#ff9dc455}
+.hero-visual .orbit{
+ width:clamp(400px,43vw,550px);height:clamp(170px,19vw,245px);
+ border-top-color:#ff3979;border-bottom-color:#ff4b8755;
+ filter:drop-shadow(0 0 7px #ff2c6a) drop-shadow(0 0 20px #ff174f75);
+ animation:levelOrbitSpin 18s linear infinite!important;
+}
+.hero-visual .orbit-two{
+ width:clamp(360px,38vw,480px);height:clamp(130px,14vw,180px);
+ border-top-color:#ffc0d6;border-bottom-color:transparent;
+ animation:levelOrbitSpinReverse 24s linear infinite!important;
+}
+.hero-visual .floating-chip{animation:levelChipFloat 6.5s ease-in-out infinite!important}
+.hero-visual .chip-bottom{animation-delay:-3.2s!important}
+.hero-visual .chip-spark{animation:iconTwinkle 3.5s ease-in-out infinite}
+.hero-visual .chip-check{animation:checkPop 3s ease-in-out infinite}
+@keyframes levelEmblemFloat{
+ 0%,100%{transform:perspective(1100px) rotateY(-20deg) rotateX(8deg) translateY(0) rotateZ(-1deg)}
+ 50%{transform:perspective(1100px) rotateY(-12deg) rotateX(4deg) translateY(-13px) rotateZ(1deg)}
+}
+@keyframes levelOrbitSpin{0%{transform:rotate(-32deg)}50%{transform:rotate(-22deg)}100%{transform:rotate(-32deg)}}
+@keyframes levelOrbitSpinReverse{0%{transform:rotate(45deg)}50%{transform:rotate(55deg)}100%{transform:rotate(45deg)}}
+@keyframes levelChipFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+[data-theme=light] .hero-visual .cube-front{
+ background:linear-gradient(145deg,#ffffffc9 0%,#f8dbe5b8 35%,#fff7fae8 100%)!important;
+ border-color:#c12a5a66!important;
+ box-shadow:inset 0 0 45px #f02c6818,0 0 45px #b5003b1a!important;
+}
+[data-theme=light] .hero-visual .cube-side{background:linear-gradient(145deg,#f6d5e0,#b5224c 65%,#7c082c)!important}
+[data-theme=light] .hero-visual .cube-front small{color:#8d1a3b!important}
+@media(max-width:760px){
+ .hero-visual{height:350px!important;overflow:hidden}
+ .hero-visual .glass-cube{width:190px!important;height:225px!important;transform:perspective(900px) rotateY(-16deg) rotateX(7deg)!important}
+ .hero-visual .cube-front img{width:82px!important}
+ .hero-visual .cube-front span{font-size:25px!important}
+ .hero-visual .orbit{width:330px;height:145px}
+ .hero-visual .orbit-two{width:300px;height:120px}
+ .hero-visual .halo-one{width:300px;height:180px}
+ .hero-visual .halo-two{width:255px;height:155px}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-visual .glass-cube,.hero-visual .orbit,.hero-visual .orbit-two,.hero-visual .floating-chip{animation:none!important}
+}
