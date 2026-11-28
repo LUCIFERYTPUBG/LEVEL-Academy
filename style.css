@@ -2080,247 +2080,55 @@ html[data-theme="dark"] .hero h1 .hero-title-main {
 }
 
 
-/* Header logo contrast: brand burgundy on light mode, crisp white on dark mode. */
-html[data-theme="light"] .site-header .brand-full-logo{
-  filter:none!important;
-  mix-blend-mode:multiply!important;
-  opacity:1!important;
-}
-html[data-theme="dark"] .site-header .brand-full-logo{
-  filter:brightness(0) invert(1)!important;
-  mix-blend-mode:normal!important;
-  opacity:1!important;
-}
-.site-header .brand-full-logo{background:transparent!important;}
 
-
-/* Header ambience images: use original, transparent artwork by active theme.
-   The art remains behind navigation/content and never washes out its colors. */
-.site-header{
+/* LEVEL Academy header art — use the updated panoramic banner in header only. */
+.site-header {
+  height:82px!important;
+  min-height:82px!important;
   position:sticky!important;
-  isolation:isolate!important;
-  overflow:hidden!important;
-  background:var(--glass)!important;
-}
-.site-header::before{
-  content:""!important;
-  position:absolute!important;
-  inset:0!important;
-  z-index:-1!important;
-  pointer-events:none!important;
-  background-image:url("assets/header-dark.png")!important;
-  background-repeat:no-repeat!important;
-  background-size:cover!important;
-  background-position:center 50%!important;
-  opacity:1!important;
-  filter:none!important;
-  mix-blend-mode:normal!important;
-}
-html[data-theme="light"] .site-header::before{
-  background-image:url("assets/level-anime-background.png")!important;
-  background-position:center 38%!important;
-}
-.site-header > *{
-  position:relative!important;
-  z-index:1!important;
-}
-.site-header .brand,
-.site-header .nav-links,
-.site-header .nav-actions{
-  position:relative!important;
-  z-index:2!important;
-}
-@media(max-width:760px){
-  .site-header::before{
-    background-position:center!important;
-    background-size:auto 150px!important;
-  }
-  html[data-theme="light"] .site-header::before{
-    background-position:center 35%!important;
-    background-size:auto 150px!important;
-  }
-}
-
-
-/* 2026-11-28: Keep both theme header artworks fitted to the exact same header box.
-   Do not use cover/auto-height here: the light artwork is a full scene while the
-   dark artwork is a panoramic strip, so cover crops them at different positions. */
-.site-header{
-  height:82px!important;
-  min-height:82px!important;
-}
-.site-header::before,
-html[data-theme="light"] .site-header::before,
-html[data-theme="dark"] .site-header::before{
-  inset:0!important;
-  width:100%!important;
-  height:100%!important;
-  background-size:100% 100%!important;
-  background-position:center center!important;
-  background-repeat:no-repeat!important;
-}
-@media(max-width:760px){
-  .site-header{
-    height:70px!important;
-    min-height:70px!important;
-  }
-  .site-header::before,
-  html[data-theme="light"] .site-header::before,
-  html[data-theme="dark"] .site-header::before{
-    background-size:100% 100%!important;
-    background-position:center center!important;
-  }
-}
-
-
-/* Final header artwork fix: use the user's updated header-dark.png in BOTH themes.
-   Its native artwork is a 1905x55 panoramic strip, so keep the header at 55px
-   and fit the image to that exact strip instead of stretching it into an 82px panel. */
-.site-header{
-  height:55px!important;
-  min-height:55px!important;
-  padding-top:0!important;
-  padding-bottom:0!important;
-}
-.site-header::before,
-html[data-theme="light"] .site-header::before,
-html[data-theme="dark"] .site-header::before{
-  background-image:url("assets/header-dark.png")!important;
-  background-size:100% 100%!important;
-  background-position:center center!important;
-  background-repeat:no-repeat!important;
-  opacity:1!important;
-  filter:none!important;
-  mix-blend-mode:normal!important;
-}
-@media(max-width:760px){
-  .site-header{
-    height:55px!important;
-    min-height:55px!important;
-  }
-  .site-header::before,
-  html[data-theme="light"] .site-header::before,
-  html[data-theme="dark"] .site-header::before{
-    background-image:url("assets/header-dark.png")!important;
-    background-size:100% 100%!important;
-    background-position:center center!important;
-  }
-}
-
-
-/* 2026-11-28 HEADER RESTORE — fix clipped/washed-out navigation.
-   The uploaded panorama was being stretched into a tiny 55px header and
-   layered over the real navigation. Keep the actual HTML header intact. */
-.site-header{
-  height:82px!important;
-  min-height:82px!important;
+  top:0!important;
+  z-index:50!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
   padding:0 max(36px,calc((100vw - 1220px)/2))!important;
-  display:flex!important;
-  align-items:center!important;
-  overflow:visible!important;
-  isolation:auto!important;
-  background:var(--glass)!important;
-  backdrop-filter:blur(24px)!important;
-  border-bottom:1px solid var(--line)!important;
+  overflow:hidden!important;
+  isolation:isolate!important;
+  background-color:var(--glass)!important;
+  background-image:url("assets/level_academy_header_no_white_margin.png")!important;
+  background-repeat:no-repeat!important;
+  background-position:center center!important;
+  background-size:100% 100%!important;
+  backdrop-filter:none!important;
 }
-.site-header::before{
-  content:none!important;
-  display:none!important;
-  background-image:none!important;
-}
-.site-header .brand{
-  flex:0 0 auto!important;
-  min-width:0!important;
-  display:flex!important;
-  align-items:center!important;
-  height:100%!important;
-}
-.site-header .brand-full-logo{
+.site-header::before,
+.site-header::after { content:none!important;display:none!important; }
+.site-header > * { position:relative!important;z-index:2!important; }
+.site-header .brand-full-logo {
   display:block!important;
   width:64px!important;
   height:auto!important;
   max-height:64px!important;
   object-fit:contain!important;
-  background:transparent!important;
 }
 .site-header .nav-links,
-.site-header .nav-actions,
-.site-header .desktop-auth{
-  position:relative!important;
-  z-index:5!important;
-  visibility:visible!important;
-  opacity:1!important;
+.site-header .nav-actions { display:flex!important;align-items:center!important; }
+.site-header .nav-links a,
+.site-header .nav-actions button,
+.site-header .nav-actions a { text-shadow:0 1px 5px #16020a!important; }
+html[data-theme="light"] .site-header {
+  background-image:url("assets/level_academy_header_no_white_margin.png")!important;
+  background-color:#260714!important;
+  color:#fff!important;
 }
-@media(max-width:760px){
-  .site-header{
-    height:70px!important;
-    min-height:70px!important;
-    padding:0 19px!important;
-    overflow:visible!important;
-  }
-  .site-header .brand-full-logo{
-    width:54px!important;
-    max-height:58px!important;
-  }
-  .site-header::before{
-    content:none!important;
-    display:none!important;
-  }
+html[data-theme="light"] .site-header .nav-links a { color:#fff!important; }
+html[data-theme="light"] .site-header .nav-links a.active { color:#fff!important; }
+html[data-theme="light"] .site-header .brand-full-logo { filter:none!important; }
+html[data-theme="dark"] .site-header .brand-full-logo { filter:none!important; }
+@media(max-width:1050px) {
+  .site-header { padding-inline:24px!important;gap:16px!important; }
 }
-
-
-/* Restore user's header panorama while keeping all navigation above it. */
-.site-header{
-  background-color:var(--glass)!important;
-  background-image:url("assets/header-dark.png")!important;
-  background-size:100% 100%!important;
-  background-position:center center!important;
-  background-repeat:no-repeat!important;
-}
-.site-header::before{
-  content:none!important;
-  display:none!important;
-}
-@media(max-width:760px){
-  .site-header{
-    background-size:100% 100%!important;
-    background-position:center center!important;
-  }
-}
-
-
-/* FIX: daytime header should use its own light artwork, never the dark panorama.
-   Keep the navigation readable and prevent the artwork from creating a gray stripe. */
-.site-header{
-  background-image:none!important;
-  background-color:var(--glass)!important;
-  background-position:center!important;
-  background-repeat:no-repeat!important;
-  background-size:cover!important;
-}
-.site-header::before{
-  content:none!important;
-  display:none!important;
-}
-html[data-theme="dark"] .site-header{
-  background-image:url("assets/header-dark.png")!important;
-  background-size:cover!important;
-  background-position:center center!important;
-  background-repeat:no-repeat!important;
-}
-html[data-theme="light"] .site-header{
-  background-color:#fff7fa!important;
-  background-image:
-    linear-gradient(90deg,rgba(255,249,252,.90),rgba(255,239,246,.78)),
-    url("assets/level-anime-background.png")!important;
-  background-size:cover!important;
-  background-position:center 42%!important;
-  background-repeat:no-repeat!important;
-}
-.site-header .brand,
-.site-header .nav-links,
-.site-header .nav-actions,
-.site-header .desktop-auth{
-  position:relative!important;
-  z-index:10!important;
+@media(max-width:760px) {
+  .site-header { height:70px!important;min-height:70px!important;padding:0 17px!important;background-size:auto 100%!important;background-position:center center!important; }
+  .site-header .brand-full-logo { width:54px!important;max-height:58px!important; }
 }
