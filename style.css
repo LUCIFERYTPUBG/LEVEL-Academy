@@ -1334,3 +1334,24 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   }
 }
 @media(prefers-reduced-motion:reduce){.courses::after{animation:none;background-position:center;}}
+
+/* Correct seam light: anchor to the hero/stats join, not the courses section.
+   A single beam travels completely across the viewport and does not reverse midway. */
+.courses::after{display:none!important;content:none!important;}
+.stats::after{
+  content:""!important;display:block!important;position:absolute!important;
+  z-index:8!important;pointer-events:none!important;top:-1px!important;
+  left:calc(50% - 50vw)!important;width:24vw!important;max-width:none!important;
+  height:2px!important;border:0!important;border-radius:999px!important;
+  background:linear-gradient(90deg,transparent 0%,rgba(255,255,255,.08) 14%,rgba(255,255,255,.55) 35%,rgba(255,255,255,1) 50%,rgba(255,255,255,.55) 65%,rgba(255,255,255,.08) 86%,transparent 100%)!important;
+  box-shadow:0 0 5px rgba(255,255,255,.65),0 0 16px rgba(255,255,255,.3)!important;
+  filter:none!important;opacity:.92!important;transform:translateX(-130%)!important;
+  animation:levelSeamBeam 6.2s linear infinite!important;
+}
+@keyframes levelSeamBeam{from{transform:translateX(-130%)!important;}to{transform:translateX(550%)!important;}}
+[data-theme="light"] .stats::after{
+  background:linear-gradient(90deg,transparent 0%,rgba(255,55,105,.08) 14%,rgba(255,55,105,.55) 35%,rgba(255,55,105,1) 50%,rgba(255,55,105,.55) 65%,rgba(255,55,105,.08) 86%,transparent 100%)!important;
+  box-shadow:0 0 5px rgba(235,35,90,.65),0 0 16px rgba(225,18,70,.28)!important;
+}
+@media(max-width:760px){.stats::after{width:30vw!important;height:2px!important;top:-1px!important;animation-duration:5.5s!important;}}
+@media(prefers-reduced-motion:reduce){.stats::after{animation:none!important;display:none!important;}}
