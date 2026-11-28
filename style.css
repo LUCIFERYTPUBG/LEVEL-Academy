@@ -1460,3 +1460,70 @@ html[data-theme="light"] .courses .course-card .course-bottom{
     margin-bottom:10px !important;
   }
 }
+
+
+/* FINAL light-theme correction: preserve the artwork, restore readable heading,
+   and reserve a separate, non-overlapping block for the AI course illustration. */
+html[data-theme="light"] .courses .section-heading h2{
+  color:#211018 !important;
+  text-shadow:0 1px 3px rgba(255,255,255,.22) !important;
+}
+html[data-theme="light"] .courses .section-heading h2 em{
+  color:#c91f50 !important;
+}
+html[data-theme="light"] .courses .course-card{
+  background:rgba(255,247,250,.88) !important;
+  backdrop-filter:blur(2px) !important;
+  border-color:rgba(158,23,63,.38) !important;
+}
+html[data-theme="light"] .courses .course-card h3{
+  color:#241018 !important;
+  text-shadow:none !important;
+}
+html[data-theme="light"] .courses .course-card p{
+  color:#6f4d5b !important;
+}
+html[data-theme="light"] .course-card.course-purple .art-creative{
+  display:block !important;
+  position:relative !important;
+  width:100% !important;
+  height:132px !important;
+  min-height:132px !important;
+  flex:none !important;
+  margin:0 0 22px !important;
+  padding:0 !important;
+  overflow:hidden !important;
+  z-index:1 !important;
+}
+html[data-theme="light"] .course-card.course-purple .art-creative img{
+  position:relative !important;
+  inset:auto !important;
+  display:block !important;
+  width:92% !important;
+  height:100% !important;
+  max-width:92% !important;
+  max-height:100% !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  transform:none !important;
+  margin:0 auto !important;
+  z-index:1 !important;
+}
+html[data-theme="light"] .course-card.course-purple h3,
+html[data-theme="light"] .course-card.course-purple p,
+html[data-theme="light"] .course-card.course-purple .course-bottom{
+  position:relative !important;
+  z-index:2 !important;
+  clear:both !important;
+}
+html[data-theme="light"] .course-card.course-purple h3{
+  margin:0 0 8px !important;
+  line-height:1.25 !important;
+}
+@media(max-width:760px){
+  html[data-theme="light"] .course-card.course-purple .art-creative{
+    height:122px !important;
+    min-height:122px !important;
+    margin-bottom:18px !important;
+  }
+}
