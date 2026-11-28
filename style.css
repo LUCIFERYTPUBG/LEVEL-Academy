@@ -2078,3 +2078,17 @@ html[data-theme="dark"] .hero h1 .hero-title-main {
   content: none !important;
   display: none !important;
 }
+
+
+/* Header logo contrast: brand burgundy on light mode, crisp white on dark mode. */
+html[data-theme="light"] .site-header .brand-full-logo{
+  filter:none!important;
+  mix-blend-mode:multiply!important;
+  opacity:1!important;
+}
+html[data-theme="dark"] .site-header .brand-full-logo{
+  filter:brightness(0) invert(1)!important;
+  mix-blend-mode:normal!important;
+  opacity:1!important;
+}
+.site-header .brand-full-logo{background:transparent!important;}
