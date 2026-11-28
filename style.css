@@ -929,3 +929,13 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 .course-art.art-computer{overflow:visible;}
 .course-art.art-computer img{display:block;width:100%;height:100%;max-width:560px;object-fit:contain;object-position:center;filter:drop-shadow(0 12px 20px rgba(237,35,111,.22));}
 @media(max-width:760px){.courses .course-art.art-computer img{width:145%;max-width:none;height:115%;margin-left:-20%;}}
+
+
+/* Fix: keep the 3D computer artwork above the course title on every screen */
+.course-card.course-red{display:flex!important;flex-direction:column!important;align-items:stretch!important;}
+.course-card.course-red .course-art.art-computer{display:grid!important;place-items:center!important;flex:0 0 132px!important;height:132px!important;min-height:132px!important;width:100%!important;overflow:hidden!important;margin:4px 0 8px!important;}
+.course-card.course-red .course-art.art-computer img{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;margin:0!important;object-fit:contain!important;object-position:center!important;transform:none!important;}
+.course-card.course-red h3{position:relative!important;z-index:2!important;flex:0 0 auto!important;margin:4px 0 8px!important;line-height:1.22!important;}
+.course-card.course-red p{position:relative!important;z-index:2!important;flex:0 0 auto!important;min-height:0!important;margin:0 0 10px!important;}
+.course-card.course-red .course-bottom{margin-top:auto!important;}
+@media(max-width:760px){.course-card.course-red{padding:18px!important}.course-card.course-red .course-art.art-computer{flex-basis:125px!important;height:125px!important;min-height:125px!important}.course-card.course-red .course-art.art-computer img{width:100%!important;height:100%!important}.course-card.course-red h3{font-size:17px!important}}
