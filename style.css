@@ -2136,7 +2136,7 @@ html[data-theme="dark"] .site-header{
 .feature-section{
   position:relative!important;
   isolation:isolate!important;
-  overflow:hidden!important;
+  overflow:visible!important;
   padding:64px 36px 86px!important;
   border-radius:24px!important;
   margin-bottom:100px!important;
