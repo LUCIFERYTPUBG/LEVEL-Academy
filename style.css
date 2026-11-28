@@ -2171,3 +2171,38 @@ html[data-theme="dark"] .site-header::before{
     background-position:center center!important;
   }
 }
+
+
+/* Final header artwork fix: use the user's updated header-dark.png in BOTH themes.
+   Its native artwork is a 1905x55 panoramic strip, so keep the header at 55px
+   and fit the image to that exact strip instead of stretching it into an 82px panel. */
+.site-header{
+  height:55px!important;
+  min-height:55px!important;
+  padding-top:0!important;
+  padding-bottom:0!important;
+}
+.site-header::before,
+html[data-theme="light"] .site-header::before,
+html[data-theme="dark"] .site-header::before{
+  background-image:url("assets/header-dark.png")!important;
+  background-size:100% 100%!important;
+  background-position:center center!important;
+  background-repeat:no-repeat!important;
+  opacity:1!important;
+  filter:none!important;
+  mix-blend-mode:normal!important;
+}
+@media(max-width:760px){
+  .site-header{
+    height:55px!important;
+    min-height:55px!important;
+  }
+  .site-header::before,
+  html[data-theme="light"] .site-header::before,
+  html[data-theme="dark"] .site-header::before{
+    background-image:url("assets/header-dark.png")!important;
+    background-size:100% 100%!important;
+    background-position:center center!important;
+  }
+}
