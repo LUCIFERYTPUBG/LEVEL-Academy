@@ -1163,3 +1163,40 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
     transform:scale(1.10)!important;
   }
 }
+
+
+/* Keep Office artwork fully inside its card while retaining a generous size */
+.course-card.course-blue{overflow:hidden!important;}
+.course-card.course-blue .art-office{
+  width:100%!important;
+  height:142px!important;
+  min-height:142px!important;
+  flex:0 0 142px!important;
+  margin:0 0 10px!important;
+  padding:0!important;
+  overflow:hidden!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+.course-card.course-blue .art-office img{
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  transform:none!important;
+  margin:0!important;
+}
+.course-card.course-blue h3{margin-top:4px!important;}
+@media(max-width:760px){
+  .course-card.course-blue .art-office{
+    height:128px!important;
+    min-height:128px!important;
+    flex-basis:128px!important;
+  }
+  .course-card.course-blue .art-office img{
+    width:100%!important;height:100%!important;transform:none!important;
+  }
+}
