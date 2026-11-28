@@ -2192,10 +2192,15 @@ html[data-theme="dark"] .site-header{
 }
 
 
-/* Extend the learning anime artwork to the divider line before About */
+/* Extend the learning anime artwork through the section gap to the divider before About.
+   height:auto is essential: the absolute top + negative bottom must determine its height. */
 .feature-section::before{
-  bottom:-100px!important; /* match the section's desktop margin-bottom */
+  inset:0 0 -100px 0!important;
+  height:auto!important;
 }
 @media(max-width:900px){
-  .feature-section::before{bottom:-70px!important;} /* match tablet/mobile section gap */
+  .feature-section::before{
+    inset:0 0 -70px 0!important;
+    height:auto!important;
+  }
 }
