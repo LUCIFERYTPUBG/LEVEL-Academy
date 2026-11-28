@@ -923,3 +923,9 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   .courses .course-art{height:92px!important}
   .courses .course-card h3{font-size:15px!important}
 }
+
+
+/* LEVEL Academy — premium 3D basics course artwork */
+.course-art.art-computer{overflow:visible;}
+.course-art.art-computer img{display:block;width:100%;height:100%;max-width:560px;object-fit:contain;object-position:center;filter:drop-shadow(0 12px 20px rgba(237,35,111,.22));}
+@media(max-width:760px){.courses .course-art.art-computer img{width:145%;max-width:none;height:115%;margin-left:-20%;}}
