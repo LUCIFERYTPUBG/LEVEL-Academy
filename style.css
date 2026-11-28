@@ -2190,3 +2190,12 @@ html[data-theme="dark"] .site-header{
   }
   .feature-section::before{background-position:46% center!important;}
 }
+
+
+/* Extend the learning anime artwork to the divider line before About */
+.feature-section::before{
+  bottom:-100px!important; /* match the section's desktop margin-bottom */
+}
+@media(max-width:900px){
+  .feature-section::before{bottom:-70px!important;} /* match tablet/mobile section gap */
+}
