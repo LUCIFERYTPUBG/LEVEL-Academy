@@ -1547,3 +1547,27 @@ html[data-theme="light"] .courses::before,
   background-repeat:no-repeat !important;
   opacity:1 !important;
 }
+
+
+/* FIX 2026-11-28: light-mode course background top seam.
+   Replace the previous pale overlay with a subtle dark wine tint so the
+   sky behind the stats row does not turn white; retain the artwork itself. */
+html[data-theme="light"] .courses::before{
+  background:
+    linear-gradient(
+      180deg,
+      rgba(38, 7, 20, .48) 0%,
+      rgba(55, 8, 26, .30) 16%,
+      rgba(72, 9, 32, .18) 36%,
+      rgba(247, 241, 241, .12) 72%,
+      rgba(247, 241, 241, .34) 100%
+    ),
+    url("assets/level-anime-background.png") center 48% / cover no-repeat !important;
+  opacity:1 !important;
+  filter:none !important;
+  mix-blend-mode:normal !important;
+}
+html[data-theme="light"] .stats,
+html[data-theme="light"] .stats .stat{
+  background:transparent !important;
+}
