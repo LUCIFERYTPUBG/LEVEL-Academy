@@ -2523,3 +2523,26 @@ body:before{
  .footer .footer-brand .brand-full-logo{width:70px!important;max-width:70px!important}
  .footer-brand-slogan{font-size:12px!important}
 }
+
+/* Light theme: show the global anime artwork instead of washing it out */
+html[data-theme="light"] body:before{
+ background:
+  linear-gradient(180deg,
+   rgba(247,241,241,.38) 0%,
+   rgba(247,241,241,.34) 38%,
+   rgba(247,241,241,.46) 72%,
+   rgba(247,241,241,.62) 100%),
+  url("assets/level_academy_anime_global_bg.png") center center/cover no-repeat!important;
+ background-attachment:fixed!important;
+ opacity:1!important;filter:saturate(1.08) contrast(1.04)!important;
+}
+html[data-theme="light"] .courses::before{
+ background:
+  linear-gradient(180deg,
+   rgba(247,241,241,.48) 0%,
+   rgba(247,241,241,.38) 28%,
+   rgba(247,241,241,.46) 68%,
+   rgba(247,241,241,.68) 100%),
+  url("assets/level_academy_anime_global_bg.png") center 46%/cover no-repeat!important;
+ opacity:1!important;filter:saturate(1.08) contrast(1.04)!important;
+}
