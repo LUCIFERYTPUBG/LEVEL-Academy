@@ -2487,3 +2487,39 @@ body:before{
  .site-header .brand-full-logo{width:82px!important;max-height:60px!important}
  .footer .footer-brand .brand-full-logo{width:88px!important;max-height:64px!important}
 }
+
+/* Footer brand lockup with the LEVEL Academy slogan */
+.footer .footer-brand{
+ display:flex!important;flex-direction:row!important;align-items:center!important;
+ gap:clamp(12px,1.5vw,24px)!important;max-width:none!important;width:max-content!important;
+ flex:0 0 auto!important;white-space:nowrap!important;
+}
+.footer .footer-brand .brand-full-logo{
+ width:104px!important;max-width:104px!important;height:auto!important;
+ max-height:74px!important;object-fit:contain!important;flex:0 0 auto!important;
+}
+.footer-brand-divider{
+ display:block!important;width:1px!important;height:42px!important;
+ background:rgba(190,28,57,.8)!important;flex:0 0 1px!important;
+}
+.footer-brand-slogan{
+ display:block!important;font-size:clamp(13px,1.05vw,19px)!important;
+ font-weight:800!important;line-height:1.15!important;letter-spacing:-.035em!important;
+ color:#f8f0f3!important;white-space:nowrap!important;
+}
+.footer-brand-slogan em{font-style:normal!important;color:#ef315d!important}
+@media(max-width:1100px){
+ .footer .footer-brand{gap:12px!important}
+ .footer .footer-brand .brand-full-logo{width:90px!important;max-width:90px!important}
+ .footer-brand-slogan{font-size:13px!important}
+}
+@media(max-width:760px){
+ .footer .footer-brand{grid-column:1/-1!important;grid-row:1!important;gap:12px!important}
+ .footer .footer-brand .brand-full-logo{width:84px!important;max-width:84px!important}
+ .footer-brand-divider{height:34px!important}
+ .footer-brand-slogan{font-size:14px!important;white-space:normal!important}
+}
+@media(max-width:390px){
+ .footer .footer-brand .brand-full-logo{width:70px!important;max-width:70px!important}
+ .footer-brand-slogan{font-size:12px!important}
+}
