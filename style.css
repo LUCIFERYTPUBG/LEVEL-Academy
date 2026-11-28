@@ -247,3 +247,61 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 @media(max-width:430px){.account-toggle{height:32px;min-width:32px;padding:0 6px;border-radius:10px;gap:4px}.account-toggle svg{width:16px;height:16px}.account-toggle .account-label{display:none}.account-toggle>i{font-size:10px}.account-dropdown{width:195px}}
 @media(max-width:360px){.account-toggle{height:30px;min-width:30px;padding:0 5px}}
 @media(prefers-reduced-motion:reduce){.account-toggle,.account-toggle>i,.account-dropdown a{transition:none}.account-dropdown{animation:none}}
+
+/* Soft premium corners + gentle micro-interactions */
+:root{--radius-soft:22px;--radius-card:20px;--radius-control:16px}
+.account-dropdown{border-radius:22px;padding:10px;box-shadow:0 22px 65px #0006,0 0 0 1px #ffffff06;backdrop-filter:blur(28px) saturate(1.25)}
+.account-dropdown a{border-radius:14px;padding:13px 12px}
+.account-option-icon{border-radius:12px;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,border-color .3s,box-shadow .3s}
+.account-dropdown a:hover .account-option-icon{transform:translateY(-2px) rotate(-7deg) scale(1.04);background:color-mix(in srgb,var(--red2) 15%,transparent);border-color:var(--red2);box-shadow:0 5px 15px #ef315f20}
+.account-option-icon:first-child{animation:iconBreathe 3.8s ease-in-out infinite}
+.account-dropdown a:nth-child(2) .account-option-icon{animation:iconTwinkle 3.2s ease-in-out infinite}
+.account-toggle{border-radius:16px;box-shadow:inset 0 1px 0 #ffffff12,0 5px 20px #0002;transition:transform .32s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s,background .3s}
+.account-toggle svg{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.account-toggle:hover svg{transform:translateY(-1px) scale(1.07)}
+.account-toggle[aria-expanded=true] svg{transform:rotate(-7deg)}
+.theme-toggle{border-radius:16px;overflow:hidden}
+.theme-icon{display:grid;place-items:center;width:22px;height:22px;position:relative}
+.theme-icon svg{position:absolute;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.theme-icon .icon-sun{opacity:0;transform:rotate(-90deg) scale(.55)}
+.theme-icon .icon-moon{opacity:1;transform:rotate(0) scale(1)}
+[data-theme=light] .theme-icon .icon-sun{opacity:1;transform:rotate(0) scale(1)}
+[data-theme=light] .theme-icon .icon-moon{opacity:0;transform:rotate(90deg) scale(.55)}
+.theme-toggle:hover .theme-icon .icon-sun{animation:sunPulse 1.4s ease-in-out infinite}
+.theme-toggle:hover .theme-icon .icon-moon{animation:moonDrift 1.6s ease-in-out infinite}
+.menu-toggle{border-radius:15px;transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,background .3s,box-shadow .3s}
+.menu-toggle:hover{transform:rotate(-5deg) scale(1.04);border-color:var(--red2);box-shadow:0 6px 20px #b0003620}
+.menu-toggle:active{transform:scale(.92)}
+.hero-points .point-icon,.stat-symbol,.course-icon,.chip-spark,.chip-check{transition:transform .35s cubic-bezier(.2,.8,.2,1),color .3s,background .3s,border-color .3s,box-shadow .3s}
+.hero-points>div:hover .point-icon{transform:translateY(-3px) rotate(-8deg);border-color:var(--red2);box-shadow:0 5px 16px #ef315f20}
+.stat:hover .stat-symbol{transform:translateY(-3px) rotate(12deg) scale(1.08);text-shadow:0 0 15px #ef315f55}
+.course-card{border-radius:22px;transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s,background .35s}
+.course-card:hover{transform:translateY(-6px) scale(1.008)}
+.course-icon{border-radius:13px}
+.course-card:hover .course-icon{transform:rotate(-8deg) scale(1.07);box-shadow:0 6px 18px #ef315f20}
+.button,.button-primary,.button-ghost{border-radius:16px;transition:transform .32s cubic-bezier(.2,.8,.2,1),box-shadow .32s,border-color .3s,background .3s}
+.button:active{transform:scale(.97)}
+.floating-chip{border-radius:17px;transition:border-color .3s,box-shadow .3s}
+.floating-chip:hover{border-color:color-mix(in srgb,var(--red2) 55%,var(--line));box-shadow:0 18px 50px #0005,0 0 20px #ef315f12}
+.chip-spark{animation:iconTwinkle 3.5s ease-in-out infinite}
+.chip-check{animation:checkPop 3s ease-in-out infinite}
+.stats{border-radius:22px}
+.stat{transition:background .3s}
+.stat:hover{background:color-mix(in srgb,var(--red2) 4%,transparent)}
+.course-bottom{border-radius:0 0 12px 12px}
+@keyframes iconBreathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes iconTwinkle{0%,100%{transform:rotate(0) scale(1);filter:drop-shadow(0 0 0 transparent)}50%{transform:rotate(7deg) scale(1.06);filter:drop-shadow(0 0 6px #ef315f40)}}
+@keyframes sunPulse{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(20deg) scale(1.08)}}
+@keyframes moonDrift{0%,100%{transform:translateX(0) rotate(0)}50%{transform:translateX(1px) rotate(-8deg)}}
+@keyframes checkPop{0%,100%{transform:scale(1)}45%{transform:scale(1.08)}}
+@media(max-width:760px){
+.account-dropdown{border-radius:20px;padding:8px}
+.account-dropdown a{border-radius:13px;padding:11px}
+.account-option-icon{border-radius:11px}
+.course-card{border-radius:19px}
+.stats{border-radius:18px}
+.button,.button-primary,.button-ghost{border-radius:14px}
+}
+@media(prefers-reduced-motion:reduce){
+.account-option-icon,.account-toggle svg,.theme-icon svg,.point-icon,.stat-symbol,.course-icon,.chip-spark,.chip-check{animation:none!important;transition:none!important}
+}
