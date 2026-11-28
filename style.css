@@ -2034,3 +2034,47 @@ html[data-theme="light"] .hero.section-wrap:before{background:linear-gradient(90
   outline:0!important;
   box-shadow:none!important;
 }
+
+
+/* 2026-11-28: remove the persistent rectangle behind the hero wordmark.
+   Force transparent backgrounds on the title and its nested span in both themes. */
+.hero h1,
+.hero h1 span,
+.hero h1 .hero-title-main,
+.hero-copy h1,
+.hero-copy h1 span,
+.hero-copy h1 .hero-title-main,
+html[data-theme="light"] .hero h1,
+html[data-theme="light"] .hero h1 span,
+html[data-theme="light"] .hero h1 .hero-title-main,
+html[data-theme="dark"] .hero h1,
+html[data-theme="dark"] .hero h1 span,
+html[data-theme="dark"] .hero h1 .hero-title-main {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  -webkit-box-decoration-break: clone !important;
+  box-decoration-break: clone !important;
+}
+.hero h1 .hero-title-main,
+.hero-copy h1 .hero-title-main,
+html[data-theme="light"] .hero h1 .hero-title-main,
+html[data-theme="dark"] .hero h1 .hero-title-main {
+  -webkit-text-fill-color: #fff !important;
+  color: #fff !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  filter: none !important;
+  text-shadow: none !important;
+  animation: none !important;
+}
+.hero h1 .hero-title-main::before,
+.hero h1 .hero-title-main::after,
+.hero-copy h1 .hero-title-main::before,
+.hero-copy h1 .hero-title-main::after {
+  content: none !important;
+  display: none !important;
+}
