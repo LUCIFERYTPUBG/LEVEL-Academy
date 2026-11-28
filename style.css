@@ -365,3 +365,66 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
  .account-dropdown b{font-size:8.5px}
  .account-dropdown small{font-size:7px}
 }
+
+/* LEVEL Academy Variant 3 hero polish */
+.hero-title-main,.hero-title-accent{
+ display:inline-block;
+ background-size:250% 100%;
+ background-position:100% 0;
+ -webkit-background-clip:text;
+ background-clip:text;
+ -webkit-text-fill-color:transparent;
+ color:transparent;
+ animation:levelHeadlineShine 6.8s cubic-bezier(.45,0,.35,1) infinite;
+}
+.hero-title-main{
+ background-image:linear-gradient(108deg,var(--text) 0%,var(--text) 39%,#fff 48%,#fff 51%,var(--text) 61%,var(--text) 100%);
+ animation-delay:.15s;
+}
+.hero-title-accent{
+ background-image:linear-gradient(108deg,var(--red2) 0%,var(--red2) 39%,#ffd5e1 48%,#fff0f5 51%,var(--red2) 61%,var(--red2) 100%);
+ animation-delay:.55s;
+}
+@keyframes levelHeadlineShine{
+ 0%,12%{background-position:100% 0}
+ 48%,100%{background-position:-100% 0}
+}
+.hero .eyebrow{animation:heroMetaReveal .75s cubic-bezier(.2,.75,.25,1) both}
+.hero .eyebrow-dot{animation:heroDotPulse 2.6s ease-in-out infinite}
+.hero .hero-text{animation:heroMetaReveal .9s .18s cubic-bezier(.2,.75,.25,1) both}
+.hero .hero-points>div{animation:heroMetaReveal .7s cubic-bezier(.2,.75,.25,1) both}
+.hero .hero-points>div:nth-child(1){animation-delay:.25s}
+.hero .hero-points>div:nth-child(2){animation-delay:.38s}
+.hero .hero-points>div:nth-child(3){animation-delay:.51s}
+@keyframes heroMetaReveal{
+ from{opacity:0;transform:translateY(9px);filter:blur(2px)}
+ to{opacity:1;transform:translateY(0);filter:blur(0)}
+}
+@keyframes heroDotPulse{
+ 0%,100%{box-shadow:0 0 7px var(--red2);transform:scale(1)}
+ 50%{box-shadow:0 0 15px var(--red2);transform:scale(1.22)}
+}
+/* Keep the right-side artwork still, as in design variant 3 */
+.hero-visual .glass-cube{animation:none!important;transform:perspective(900px) rotateY(-18deg) rotateX(7deg)!important}
+.hero-visual .floating-chip{animation:none!important}
+.hero-visual .orbit,.hero-visual .orbit-two,.hero-visual .halo{animation:none!important}
+.hero-visual .floating-chip{box-shadow:0 12px 32px #0003}
+/* Softer, more premium CTA corners and restrained interaction */
+.hero-buttons .button{
+ border-radius:18px;
+ transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s,background .3s;
+}
+.hero-buttons .button-primary{box-shadow:0 9px 28px #b1003528}
+.hero-buttons .button-primary:hover{transform:translateY(-2px);box-shadow:0 13px 34px #b1003540}
+.hero-buttons .button-ghost:hover{border-color:color-mix(in srgb,var(--red2) 55%,var(--line));transform:translateY(-2px)}
+.hero-buttons .button:active{transform:scale(.985)}
+.hero-buttons .button .arrow{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.hero-buttons .button-primary:hover .arrow{transform:translate(2px,-2px)}
+.hero-buttons .button-ghost:hover .arrow{transform:translateX(3px)}
+@media(max-width:760px){
+ .hero-title-main,.hero-title-accent{display:inline}
+ .hero-buttons .button{border-radius:16px}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-title-main,.hero-title-accent,.hero .eyebrow,.hero .hero-text,.hero .hero-points>div,.hero .eyebrow-dot{animation:none!important}
+}
