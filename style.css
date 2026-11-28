@@ -2204,3 +2204,38 @@ html[data-theme="dark"] .site-header{
     height:auto!important;
   }
 }
+
+/* ABOUT section: tighten vertical rhythm and make the emblem more prominent */
+.about{
+  gap:clamp(42px,5vw,70px)!important;
+  padding:52px 0 64px!important;
+}
+.about-art{
+  height:330px!important;
+}
+.about-emblem{
+  width:200px!important;
+  height:210px!important;
+}
+.about-orbit{
+  width:370px!important;
+  height:185px!important;
+}
+.about-label{
+  bottom:28px!important;
+}
+@media(max-width:760px){
+  .about{
+    grid-template-columns:1fr!important;
+    gap:20px!important;
+    padding:38px 0 58px!important;
+  }
+  .about-art{height:270px!important;}
+  .about-emblem{width:160px!important;height:170px!important;}
+  .about-orbit{width:290px!important;height:145px!important;}
+  .about-label{bottom:18px!important;}
+}
+@media(max-width:390px){
+  .about{padding:32px 0 48px!important;}
+  .about-art{height:245px!important;}
+}
