@@ -1932,3 +1932,27 @@ html[data-theme="light"] .hero.section-wrap:before{background:linear-gradient(90
  .hero-background-image{object-position:66% center!important;opacity:1!important;}
  .hero.section-wrap:before{background:linear-gradient(90deg,rgba(16,5,11,.92),rgba(20,5,13,.66) 70%,rgba(20,5,13,.35)),linear-gradient(0deg,rgba(18,4,11,.58),transparent 60%)!important;}
 }
+
+
+/* Permanent hero wordmark refinement: pure white, no red glow, smooth recurring white shimmer. */
+.hero .hero-title-main{
+  letter-spacing:-.035em!important;
+  word-spacing:.12em!important;
+  background-image:linear-gradient(110deg,#fdfdfd 0%,#fdfdfd 38%,#fff 47%,#fff 53%,#fdfdfd 62%,#fdfdfd 100%)!important;
+  background-size:300% 100%!important;
+  background-position:100% 0!important;
+  -webkit-background-clip:text!important;
+  background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+  color:transparent!important;
+  filter:none!important;
+  text-shadow:none!important;
+  animation:levelAcademyWhiteSweep 4.8s linear infinite!important;
+}
+@keyframes levelAcademyWhiteSweep{
+  from{background-position:100% 0}
+  to{background-position:-100% 0}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero .hero-title-main{animation:none!important;background-position:50% 0!important}
+}
