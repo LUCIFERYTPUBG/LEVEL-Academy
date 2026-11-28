@@ -1060,3 +1060,7 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 .course-card.course-purple .art-creative img{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;margin:0 auto!important;filter:none!important;}
 .course-card.course-purple h3{margin-top:8px!important;}
 @media(max-width:760px){.course-card.course-purple .art-creative{height:125px!important;min-height:125px!important;}}
+
+
+/* AI course card: add a little breathing room below the illustration */
+.course-card.course-purple h3{margin-top:16px!important;}
