@@ -1242,3 +1242,23 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 .stats .stat{position:relative!important;z-index:4!important;}
 .courses{isolation:isolate!important;}
 .courses::before{z-index:-1!important;}
+
+
+/* Seamless blend: softly feather the anime section into the hero above */
+.courses::before{
+  background-image:linear-gradient(180deg,rgba(16,7,11,0) 0%,rgba(16,7,11,.12) 9%,rgba(16,7,11,.42) 23%,rgba(16,7,11,.58) 48%,rgba(16,7,11,.82) 78%,rgba(16,7,11,.98) 100%),url("assets/level-anime-background.png")!important;
+  background-size:100% 100%,cover!important;
+  background-position:center,center 48%!important;
+  background-repeat:no-repeat!important;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.35) 7%,#000 21%,#000 83%,transparent 100%)!important;
+  mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.35) 7%,#000 21%,#000 83%,transparent 100%)!important;
+}
+[data-theme="light"] .courses::before{
+  background-image:linear-gradient(180deg,rgba(247,241,241,0) 0%,rgba(247,241,241,.12) 9%,rgba(247,241,241,.42) 23%,rgba(247,241,241,.62) 48%,rgba(247,241,241,.84) 78%,rgba(247,241,241,.98) 100%),url("assets/level-anime-background.png")!important;
+}
+@media(max-width:760px){
+  .courses::before{
+    -webkit-mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.4) 8%,#000 24%,#000 82%,transparent 100%)!important;
+    mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.4) 8%,#000 24%,#000 82%,transparent 100%)!important;
+  }
+}
