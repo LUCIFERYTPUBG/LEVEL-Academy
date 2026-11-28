@@ -2286,3 +2286,17 @@ body:before{
     linear-gradient(180deg,rgba(247,241,241,.90),rgba(247,241,241,.70) 28%,rgba(247,241,241,.76) 68%,rgba(247,241,241,.96)),
     url("assets/level_academy_anime_global_bg.png") center 46%/cover no-repeat!important;
 }
+
+/* Final CTA + footer: tighter spacing and keep decorative orbit away from content */
+.cta{padding:58px 30px 70px!important;margin-bottom:54px!important;background:linear-gradient(135deg,rgba(27,11,18,.78),rgba(16,7,11,.72))!important;backdrop-filter:blur(10px)!important;min-height:0!important;}
+.cta h2{margin:14px 0 16px!important;}
+.cta>p:not(.section-kicker){margin-bottom:24px!important;}
+.cta-lines{bottom:-185px!important;opacity:.55!important;pointer-events:none!important;z-index:0!important;}
+.cta .section-kicker,.cta h2,.cta>p:not(.section-kicker),.cta .button{z-index:2!important;}
+.footer{margin-top:0!important;padding:24px 0 30px!important;background:linear-gradient(180deg,rgba(16,7,11,.18),rgba(16,7,11,.45))!important;}
+@media(max-width:760px){
+ .cta{padding:48px 18px 58px!important;margin-bottom:42px!important;border-radius:18px!important;}
+ .cta h2{font-size:clamp(30px,8vw,38px)!important;}
+ .cta-lines{bottom:-145px!important;}
+ .footer{padding:20px 0 26px!important;}
+}
