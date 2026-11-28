@@ -2081,8 +2081,9 @@ html[data-theme="dark"] .hero h1 .hero-title-main {
 
 
 
-/* LEVEL Academy header art — use the updated panoramic banner in header only. */
-.site-header {
+
+/* Clean, text-free anime background confined to the header only. */
+.site-header{
   height:82px!important;
   min-height:82px!important;
   position:sticky!important;
@@ -2094,41 +2095,31 @@ html[data-theme="dark"] .hero h1 .hero-title-main {
   padding:0 max(36px,calc((100vw - 1220px)/2))!important;
   overflow:hidden!important;
   isolation:isolate!important;
-  background-color:var(--glass)!important;
-  background-image:url("assets/level_academy_header_no_white_margin.png")!important;
+  background-color:#170610!important;
+  background-image:url("assets/level_academy_header_background_clean.png")!important;
   background-repeat:no-repeat!important;
   background-position:center center!important;
-  background-size:100% 100%!important;
+  background-size:cover!important;
   backdrop-filter:none!important;
+  border-bottom:1px solid rgba(255,100,150,.35)!important;
 }
-.site-header::before,
-.site-header::after { content:none!important;display:none!important; }
-.site-header > * { position:relative!important;z-index:2!important; }
-.site-header .brand-full-logo {
-  display:block!important;
-  width:64px!important;
-  height:auto!important;
-  max-height:64px!important;
-  object-fit:contain!important;
+.site-header::before,.site-header::after{content:none!important;display:none!important;}
+.site-header>*{position:relative!important;z-index:2!important;}
+.site-header .brand-full-logo{display:block!important;width:64px!important;height:auto!important;max-height:64px!important;object-fit:contain!important;}
+.site-header .nav-links,.site-header .nav-actions{display:flex!important;align-items:center!important;}
+.site-header .nav-links a{color:#fff!important;text-shadow:0 1px 5px #16020a!important;}
+.site-header .nav-links a.active{color:#fff!important;}
+.site-header .nav-actions .theme-toggle,.site-header .nav-actions .login{color:#fff!important;}
+.site-header .signup{color:#fff!important;}
+html[data-theme="light"] .site-header,
+html[data-theme="dark"] .site-header{
+  background-color:#170610!important;
+  background-image:url("assets/level_academy_header_background_clean.png")!important;
+  background-position:center center!important;
+  background-size:cover!important;
 }
-.site-header .nav-links,
-.site-header .nav-actions { display:flex!important;align-items:center!important; }
-.site-header .nav-links a,
-.site-header .nav-actions button,
-.site-header .nav-actions a { text-shadow:0 1px 5px #16020a!important; }
-html[data-theme="light"] .site-header {
-  background-image:url("assets/level_academy_header_no_white_margin.png")!important;
-  background-color:#260714!important;
-  color:#fff!important;
-}
-html[data-theme="light"] .site-header .nav-links a { color:#fff!important; }
-html[data-theme="light"] .site-header .nav-links a.active { color:#fff!important; }
-html[data-theme="light"] .site-header .brand-full-logo { filter:none!important; }
-html[data-theme="dark"] .site-header .brand-full-logo { filter:none!important; }
-@media(max-width:1050px) {
-  .site-header { padding-inline:24px!important;gap:16px!important; }
-}
-@media(max-width:760px) {
-  .site-header { height:70px!important;min-height:70px!important;padding:0 17px!important;background-size:auto 100%!important;background-position:center center!important; }
-  .site-header .brand-full-logo { width:54px!important;max-height:58px!important; }
+@media(max-width:1050px){.site-header{padding-inline:24px!important;gap:16px!important;}}
+@media(max-width:760px){
+ .site-header{height:70px!important;min-height:70px!important;padding:0 17px!important;background-position:center center!important;background-size:cover!important;}
+ .site-header .brand-full-logo{width:54px!important;max-height:58px!important;}
 }
