@@ -1676,3 +1676,87 @@ html[data-theme="light"] .stats .stat {
     background-position: center, 60% 48% !important;
   }
 }
+
+
+/* LIGHT MODE TEXT CONTRAST FIX — readable text over the dark anime artwork.
+   Preserve the background image and course-card colors; only improve text contrast. */
+html[data-theme="light"] .hero .hero-title-main,
+html[data-theme="light"] .hero h1 .hero-title-main {
+  color: #fff7fa !important;
+  text-shadow: 0 2px 14px rgba(24, 0, 12, .48) !important;
+}
+html[data-theme="light"] .hero .hero-title-accent,
+html[data-theme="light"] .hero h1 em {
+  color: #ff4776 !important;
+  text-shadow: 0 2px 14px rgba(24, 0, 12, .38) !important;
+}
+html[data-theme="light"] .hero .eyebrow,
+html[data-theme="light"] .courses .section-kicker,
+html[data-theme="light"] .feature-section .section-kicker,
+html[data-theme="light"] .about .section-kicker,
+html[data-theme="light"] .cta .section-kicker {
+  color: #ff4776 !important;
+  text-shadow: 0 1px 8px rgba(20, 0, 10, .35) !important;
+}
+html[data-theme="light"] .hero .hero-text {
+  color: #f7e8ee !important;
+  text-shadow: 0 1px 8px rgba(20, 0, 10, .5) !important;
+}
+html[data-theme="light"] .stats .stat b {
+  color: #fff7fa !important;
+  text-shadow: 0 1px 8px rgba(20, 0, 10, .55) !important;
+}
+html[data-theme="light"] .stats .stat small {
+  color: #f3dce5 !important;
+  text-shadow: 0 1px 7px rgba(20, 0, 10, .65) !important;
+}
+html[data-theme="light"] .courses .section-heading h2 {
+  color: #fff7fa !important;
+  text-shadow: 0 2px 14px rgba(20, 0, 10, .6) !important;
+}
+html[data-theme="light"] .courses .section-heading h2 em {
+  color: #ff4776 !important;
+}
+html[data-theme="light"] .courses .text-link {
+  color: #fff0f5 !important;
+  text-shadow: 0 1px 8px rgba(20, 0, 10, .55) !important;
+}
+html[data-theme="light"] .feature-section .feature-heading h2,
+html[data-theme="light"] .feature-section .feature-heading h2 em {
+  color: #fff7fa !important;
+  text-shadow: 0 2px 12px rgba(20, 0, 10, .55) !important;
+}
+html[data-theme="light"] .feature-section .feature-heading h2 em {
+  color: #ff4776 !important;
+}
+html[data-theme="light"] .feature-section .feature-heading > p:last-child {
+  color: #f1dfe7 !important;
+  text-shadow: 0 1px 8px rgba(20, 0, 10, .5) !important;
+}
+html[data-theme="light"] .feature-list h3 {
+  color: #fff7fa !important;
+}
+html[data-theme="light"] .feature-list p {
+  color: #f0dce5 !important;
+}
+html[data-theme="light"] .feature-list article > span,
+html[data-theme="light"] .feature-list article > b {
+  color: #ff4776 !important;
+}
+html[data-theme="light"] .about-copy h2,
+html[data-theme="light"] .about-copy h2 em,
+html[data-theme="light"] .about-copy > p:not(.section-kicker) {
+  color: #fff7fa !important;
+  text-shadow: 0 1px 10px rgba(20, 0, 10, .5) !important;
+}
+html[data-theme="light"] .about-copy h2 em {
+  color: #ff4776 !important;
+}
+html[data-theme="light"] .cta h2,
+html[data-theme="light"] .cta h2 em,
+html[data-theme="light"] .cta > p:not(.section-kicker) {
+  color: #fff7fa !important;
+}
+html[data-theme="light"] .cta h2 em {
+  color: #ff4776 !important;
+}
