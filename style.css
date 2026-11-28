@@ -945,3 +945,62 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 .course-card.course-red .course-art.art-computer{overflow:visible!important;height:auto!important;min-height:0!important;flex:0 0 auto!important;aspect-ratio:auto!important;padding:0!important;}
 .course-card.course-red .course-art.art-computer img{display:block!important;width:100%!important;height:auto!important;max-width:100%!important;max-height:none!important;object-fit:contain!important;object-position:center!important;margin:0 auto!important;}
 @media(max-width:760px){.course-card.course-red .course-art.art-computer{width:100%!important}.course-card.course-red .course-art.art-computer img{width:100%!important;height:auto!important}}
+
+
+/* Office course card: balanced Word illustration, no clipping or text overlap */
+.course-card.course-blue{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  min-height:350px!important;
+}
+.course-card.course-blue .course-top{flex:0 0 auto!important;margin-bottom:6px!important}
+.course-card.course-blue .art-office{
+  width:100%!important;
+  height:138px!important;
+  min-height:138px!important;
+  flex:0 0 138px!important;
+  display:grid!important;
+  place-items:center!important;
+  overflow:visible!important;
+  margin:0 0 8px!important;
+  position:relative!important;
+}
+.course-card.course-blue .art-office:before{
+  content:""!important;
+  position:absolute!important;
+  width:130px!important;height:110px!important;
+  border-radius:50%!important;
+  background:radial-gradient(ellipse,rgba(35,121,255,.24),rgba(35,121,255,.07) 48%,transparent 72%)!important;
+  filter:blur(16px)!important;
+  z-index:0!important;
+}
+.course-card.course-blue .office-sheet{
+  position:relative!important;
+  z-index:1!important;
+  width:82px!important;height:100px!important;
+  box-sizing:border-box!important;
+  padding:13px 10px!important;
+  transform:rotate(-7deg) translateY(2px)!important;
+  flex:0 0 auto!important;
+}
+.course-card.course-blue .office-sheet span{font-size:31px!important;line-height:1!important;margin-bottom:8px!important}
+.course-card.course-blue h3{
+  position:relative!important;z-index:2!important;
+  margin:4px 0 8px!important;
+  flex:0 0 auto!important;
+  font-size:19px!important;line-height:1.22!important;
+}
+.course-card.course-blue p{
+  position:relative!important;z-index:2!important;
+  margin:0 0 12px!important;min-height:0!important;
+  flex:0 0 auto!important;font-size:12px!important;line-height:1.55!important;
+}
+.course-card.course-blue .course-bottom{margin-top:auto!important;flex:0 0 auto!important}
+@media(max-width:760px){
+  .course-card.course-blue{padding:18px!important;min-height:350px!important}
+  .course-card.course-blue .art-office{height:132px!important;min-height:132px!important;flex-basis:132px!important}
+  .course-card.course-blue .office-sheet{width:76px!important;height:94px!important}
+  .course-card.course-blue h3{font-size:17px!important}
+  .course-card.course-blue p{font-size:11px!important}
+}
