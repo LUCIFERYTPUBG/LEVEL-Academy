@@ -2239,3 +2239,25 @@ html[data-theme="dark"] .site-header{
   .about{padding:32px 0 48px!important;}
   .about-art{height:245px!important;}
 }
+
+/* ABOUT: replace the 3D emblem/orbit with the uploaded anime artwork */
+.about-art{
+  background:
+    linear-gradient(90deg,rgba(16,7,11,.10),rgba(16,7,11,.04)),
+    url("assets/level_academy_about_anime_bg.png") center/cover no-repeat!important;
+  border:1px solid rgba(240,59,101,.18)!important;
+  border-radius:22px!important;
+  overflow:hidden!important;
+}
+.about-art .about-orbit,
+.about-art .about-emblem,
+.about-art .about-label{
+  display:none!important;
+}
+@media(max-width:760px){
+  .about-art{
+    height:280px!important;
+    background-position:center center!important;
+    border-radius:16px!important;
+  }
+}
