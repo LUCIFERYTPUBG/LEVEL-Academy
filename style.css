@@ -1956,3 +1956,11 @@ html[data-theme="light"] .hero.section-wrap:before{background:linear-gradient(90
 @media(prefers-reduced-motion:reduce){
  .hero .hero-title-main{animation:none!important;background-position:50% 0!important}
 }
+
+
+/* Hero headline: allow the last line's descenders and lower edge to render fully. */
+.hero .hero-copy,.hero h1,.hero .hero-title-accent{height:auto!important;max-height:none!important;overflow:visible!important}
+.hero h1{line-height:1.16!important;padding-bottom:.18em!important;margin-bottom:18px!important}
+.hero .hero-title-accent{display:inline-block!important;line-height:1.16!important;padding-bottom:.14em!important;vertical-align:baseline!important;filter:none!important;text-shadow:none!important}
+/* LEVEL Academy stays clean white; remove legacy red glow and shimmer override conflicts. */
+.hero .hero-title-main{letter-spacing:-.035em!important;word-spacing:.12em!important;background:none!important;-webkit-text-fill-color:#fff!important;color:#fff!important;filter:none!important;text-shadow:none!important;animation:none!important}
