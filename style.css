@@ -1964,3 +1964,36 @@ html[data-theme="light"] .hero.section-wrap:before{background:linear-gradient(90
 .hero .hero-title-accent{display:inline-block!important;line-height:1.16!important;padding-bottom:.14em!important;vertical-align:baseline!important;filter:none!important;text-shadow:none!important}
 /* LEVEL Academy stays clean white; remove legacy red glow and shimmer override conflicts. */
 .hero .hero-title-main{letter-spacing:-.035em!important;word-spacing:.12em!important;background:none!important;-webkit-text-fill-color:#fff!important;color:#fff!important;filter:none!important;text-shadow:none!important;animation:none!important}
+
+
+/* Remove the accidental rectangular backdrop/outline behind the LEVEL Academy wordmark. */
+.hero h1 .hero-title-main,
+.hero .hero-title-main{
+  display:inline!important;
+  background:transparent!important;
+  background-color:transparent!important;
+  background-image:none!important;
+  background-clip:border-box!important;
+  -webkit-background-clip:border-box!important;
+  -webkit-text-fill-color:#fff!important;
+  color:#fff!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  text-shadow:none!important;
+  filter:none!important;
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+  animation:none!important;
+  position:static!important;
+}
+.hero h1 .hero-title-main::before,
+.hero h1 .hero-title-main::after,
+.hero .hero-title-main::before,
+.hero .hero-title-main::after{
+  content:none!important;
+  display:none!important;
+  background:none!important;
+  border:0!important;
+  box-shadow:none!important;
+}
