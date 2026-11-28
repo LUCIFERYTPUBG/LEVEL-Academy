@@ -1816,3 +1816,37 @@ html[data-theme="light"] .hero:before{
 .hero .hero-buttons .button{position:relative!important;z-index:9!important;}
 html[data-theme="light"] .hero-background-image{z-index:-2!important;opacity:.92!important;filter:none!important;mix-blend-mode:normal!important;}
 html[data-theme="light"] .hero:before{z-index:-1!important;}
+
+
+/* Light theme hero: keep the whole heading clear of the sticky header and legible. */
+@media (min-width: 761px){
+  html[data-theme="light"] .hero.section-wrap{
+    padding-top:clamp(100px,9vw,140px)!important;
+    padding-bottom:clamp(70px,7vw,100px)!important;
+    min-height:700px!important;
+    align-items:center!important;
+  }
+}
+html[data-theme="light"] .hero .hero-copy,
+html[data-theme="light"] .hero .eyebrow,
+html[data-theme="light"] .hero h1,
+html[data-theme="light"] .hero .hero-title-main,
+html[data-theme="light"] .hero h1 .hero-title-main{
+  position:relative!important;
+  z-index:10!important;
+  color:#fff7fa!important;
+  text-shadow:0 2px 16px rgba(12,0,7,.72)!important;
+}
+html[data-theme="light"] .hero h1 .hero-title-accent,
+html[data-theme="light"] .hero h1 em{
+  color:#ff4776!important;
+  text-shadow:0 2px 16px rgba(12,0,7,.62)!important;
+}
+html[data-theme="light"] .hero .hero-text{
+  color:#fff0f5!important;
+  text-shadow:0 1px 10px rgba(12,0,7,.75)!important;
+}
+html[data-theme="light"] .hero .hero-buttons{margin-top:32px!important;}
+@media(max-width:760px){
+  html[data-theme="light"] .hero.section-wrap{padding-top:56px!important;}
+}
