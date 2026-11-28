@@ -1081,3 +1081,53 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   opacity:.035!important;
   filter:blur(48px)!important;
 }
+
+
+/* Office course card: fix artwork-to-title spacing and prevent title clipping */
+.course-card.course-blue{
+  height:auto!important;
+  min-height:390px!important;
+  overflow:visible!important;
+  padding-bottom:22px!important;
+}
+.course-card.course-blue .art-office{
+  height:126px!important;
+  min-height:126px!important;
+  flex:0 0 126px!important;
+  margin:0 0 18px!important;
+  overflow:visible!important;
+}
+.course-card.course-blue .art-office img{
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:126px!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  margin:0 auto!important;
+  background:transparent!important;
+  mix-blend-mode:multiply!important;
+  filter:none!important;
+}
+.course-card.course-blue h3{
+  display:block!important;
+  position:relative!important;
+  margin:8px 0 10px!important;
+  line-height:1.25!important;
+  overflow:visible!important;
+}
+.course-card.course-blue p{
+  display:block!important;
+  margin:0 0 14px!important;
+  overflow:visible!important;
+}
+.course-card.course-blue .course-bottom{
+  margin-top:auto!important;
+  padding-top:14px!important;
+}
+@media(max-width:760px){
+  .course-card.course-blue{min-height:360px!important;padding:18px!important;padding-bottom:22px!important}
+  .course-card.course-blue .art-office{height:118px!important;min-height:118px!important;flex-basis:118px!important;margin-bottom:16px!important}
+  .course-card.course-blue .art-office img{max-height:118px!important}
+  .course-card.course-blue h3{margin-top:8px!important;font-size:17px!important}
+}
