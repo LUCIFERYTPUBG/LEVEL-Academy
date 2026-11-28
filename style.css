@@ -1527,3 +1527,23 @@ html[data-theme="light"] .course-card.course-purple h3{
     margin-bottom:18px !important;
   }
 }
+
+
+/* Light mode: remove the pale/white veil over the upper anime background.
+   Keep the background image at its original color and contrast. */
+html[data-theme="light"] .courses::before,
+[data-theme="light"] .courses::before{
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(247,241,241,.10) 0%,
+      rgba(247,241,241,.06) 28%,
+      rgba(247,241,241,.08) 68%,
+      rgba(247,241,241,.24) 100%
+    ),
+    url("assets/level-anime-background.png") !important;
+  background-position:center 48% !important;
+  background-size:cover !important;
+  background-repeat:no-repeat !important;
+  opacity:1 !important;
+}
