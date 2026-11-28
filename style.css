@@ -669,3 +669,56 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   .hero-buttons .button{font-size:9px!important;padding:0 8px!important}
   .hero-buttons .button .arrow{font-size:15px!important}
 }
+
+
+/* Stats row: distinct icon colors and a compact single-row mobile layout */
+.stat:nth-child(1) .stat-symbol{color:#ffffff}
+.stat:nth-child(2) .stat-symbol{color:#63d8ff}
+.stat:nth-child(3) .stat-symbol{color:#ffc45b}
+.stat:nth-child(4) .stat-symbol{color:#d8a5ff}
+.stat-flag{font-family:"Apple Color Emoji","Segoe UI Emoji",sans-serif;color:initial!important;font-size:24px!important;line-height:1}
+.stat:hover .stat-flag{transform:translateY(-2px) scale(1.06)}
+@media(max-width:760px){
+  .stats{
+    display:grid!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    width:calc(100% - 38px)!important;
+    margin:0 auto 55px!important;
+    border-radius:18px!important;
+    overflow:hidden!important;
+  }
+  .stats .stat{
+    min-width:0!important;
+    padding:10px 3px!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:5px!important;
+    text-align:center!important;
+    border-right:1px solid var(--line)!important;
+    border-bottom:0!important;
+  }
+  .stats .stat:last-child{border-right:0!important}
+  .stats .stat-symbol{font-size:17px!important;line-height:1!important}
+  .stats .stat b{font-size:10px!important;line-height:1.15!important;white-space:nowrap!important}
+  .stats .stat small{
+    display:block!important;
+    font-size:6px!important;
+    line-height:1.2!important;
+    margin-top:2px!important;
+    max-width:100%!important;
+    overflow-wrap:anywhere!important;
+  }
+}
+@media(max-width:390px){
+  .stats{width:calc(100% - 30px)!important;margin-bottom:45px!important}
+  .stats .stat{padding:9px 2px!important;gap:4px!important}
+  .stats .stat-symbol{font-size:15px!important}
+  .stats .stat b{font-size:9px!important}
+  .stats .stat small{font-size:5.5px!important}
+}
+@media(max-width:340px){
+  .stats .stat small{display:none!important}
+  .stats .stat{padding:10px 1px!important}
+}
