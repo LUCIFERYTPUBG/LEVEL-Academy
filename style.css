@@ -1200,3 +1200,19 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
     width:100%!important;height:100%!important;transform:none!important;
   }
 }
+
+
+/* Final Office card artwork layout: full image inside its own reserved area */
+.course-card.course-blue{display:flex!important;flex-direction:column!important;align-items:stretch!important;height:auto!important;min-height:390px!important;overflow:hidden!important;}
+.course-card.course-blue .course-top{flex:0 0 auto!important;margin-bottom:8px!important;}
+.course-card.course-blue .art-office{position:relative!important;display:flex!important;align-items:center!important;justify-content:center!important;width:100%!important;height:168px!important;min-height:168px!important;flex:0 0 168px!important;margin:0 0 8px!important;padding:0!important;overflow:hidden!important;}
+.course-card.course-blue .art-office img{position:static!important;display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important;margin:0!important;background:transparent!important;mix-blend-mode:normal!important;filter:none!important;}
+.course-card.course-blue h3{display:block!important;position:relative!important;flex:0 0 auto!important;margin:0 0 9px!important;line-height:1.25!important;overflow:visible!important;}
+.course-card.course-blue p{display:block!important;position:relative!important;flex:0 0 auto!important;margin:0 0 14px!important;line-height:1.55!important;overflow:visible!important;}
+.course-card.course-blue .course-bottom{flex:0 0 auto!important;margin-top:auto!important;padding-top:14px!important;}
+@media(max-width:760px){
+.course-card.course-blue{min-height:370px!important;padding:18px!important;padding-bottom:22px!important;}
+.course-card.course-blue .art-office{height:158px!important;min-height:158px!important;flex-basis:158px!important;margin-bottom:8px!important;}
+.course-card.course-blue .art-office img{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;transform:none!important;}
+.course-card.course-blue h3{margin:0 0 8px!important;font-size:17px!important;}
+}
