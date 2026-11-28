@@ -1222,3 +1222,11 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 @media(min-width:1051px){
   .courses .course-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;}
 }
+
+
+/* LEVEL Academy — anime background artwork for the course/skills section */
+.courses{position:relative;isolation:isolate;}
+.courses::before{content:"";position:absolute;z-index:0;pointer-events:none;top:-54px;bottom:-54px;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(180deg,rgba(16,7,11,.92) 0%,rgba(16,7,11,.58) 24%,rgba(16,7,11,.48) 62%,rgba(16,7,11,.94) 100%),url("assets/level-anime-background.png") center 46%/cover no-repeat;opacity:.9;}
+.courses>.section-heading,.courses>.course-grid{position:relative;z-index:1;}
+[data-theme="light"] .courses::before{background:linear-gradient(180deg,rgba(247,241,241,.92),rgba(247,241,241,.72) 25%,rgba(247,241,241,.72) 65%,rgba(247,241,241,.96)),url("assets/level-anime-background.png") center 46%/cover no-repeat;opacity:.82;}
+@media(max-width:760px){.courses::before{top:-36px;bottom:-36px;background-position:62% center;}}
