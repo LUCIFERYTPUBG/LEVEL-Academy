@@ -1887,3 +1887,48 @@ html[data-theme="dark"] .hero .hero-title-main{
   background-image:linear-gradient(108deg,#fff 0%,#fff 38%,#ffe4ec 47%,#fff 53%,#fff 62%,#fff 100%)!important;
   filter:drop-shadow(0 0 6px rgba(255,54,111,.42)) drop-shadow(0 0 16px rgba(255,54,111,.28))!important;
 }
+
+
+/* FIX: hero artwork was placed behind the hero's own stacking/background layer,
+   so it looked clipped/empty beneath the headline. Use a clear layer stack. */
+.hero.section-wrap{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:visible!important;
+  background:transparent!important;
+}
+.hero-background-image{
+  position:absolute!important;
+  top:0!important;
+  bottom:0!important;
+  left:50%!important;
+  width:100vw!important;
+  height:100%!important;
+  max-width:none!important;
+  transform:translateX(-50%)!important;
+  object-fit:cover!important;
+  object-position:68% center!important;
+  z-index:0!important;
+  opacity:1!important;
+  pointer-events:none!important;
+  filter:none!important;
+  mix-blend-mode:normal!important;
+}
+.hero.section-wrap:before{
+  position:absolute!important;
+  inset:0!important;
+  left:50%!important;
+  width:100vw!important;
+  transform:translateX(-50%)!important;
+  z-index:1!important;
+  pointer-events:none!important;
+  background:linear-gradient(90deg,rgba(16,5,11,.96) 0%,rgba(22,5,13,.82) 35%,rgba(26,5,14,.42) 68%,rgba(20,4,11,.12) 100%),linear-gradient(0deg,rgba(18,4,11,.54),transparent 55%)!important;
+}
+.hero-copy{position:relative!important;z-index:2!important;}
+.hero .hero-buttons,.hero .hero-buttons .button{position:relative!important;z-index:3!important;visibility:visible!important;opacity:1!important;}
+html[data-theme="light"] .hero-background-image{opacity:1!important;filter:none!important;mix-blend-mode:normal!important;}
+html[data-theme="light"] .hero.section-wrap:before{background:linear-gradient(90deg,rgba(16,5,11,.96) 0%,rgba(22,5,13,.82) 35%,rgba(26,5,14,.42) 68%,rgba(20,4,11,.12) 100%),linear-gradient(0deg,rgba(18,4,11,.54),transparent 55%)!important;}
+@media(max-width:760px){
+ .hero-background-image{object-position:66% center!important;opacity:1!important;}
+ .hero.section-wrap:before{background:linear-gradient(90deg,rgba(16,5,11,.92),rgba(20,5,13,.66) 70%,rgba(20,5,13,.35)),linear-gradient(0deg,rgba(18,4,11,.58),transparent 60%)!important;}
+}
