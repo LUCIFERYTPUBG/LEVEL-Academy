@@ -2287,3 +2287,40 @@ html[data-theme="dark"] .site-header::before{
     background-position:center center!important;
   }
 }
+
+
+/* FIX: daytime header should use its own light artwork, never the dark panorama.
+   Keep the navigation readable and prevent the artwork from creating a gray stripe. */
+.site-header{
+  background-image:none!important;
+  background-color:var(--glass)!important;
+  background-position:center!important;
+  background-repeat:no-repeat!important;
+  background-size:cover!important;
+}
+.site-header::before{
+  content:none!important;
+  display:none!important;
+}
+html[data-theme="dark"] .site-header{
+  background-image:url("assets/header-dark.png")!important;
+  background-size:cover!important;
+  background-position:center center!important;
+  background-repeat:no-repeat!important;
+}
+html[data-theme="light"] .site-header{
+  background-color:#fff7fa!important;
+  background-image:
+    linear-gradient(90deg,rgba(255,249,252,.90),rgba(255,239,246,.78)),
+    url("assets/level-anime-background.png")!important;
+  background-size:cover!important;
+  background-position:center 42%!important;
+  background-repeat:no-repeat!important;
+}
+.site-header .brand,
+.site-header .nav-links,
+.site-header .nav-actions,
+.site-header .desktop-auth{
+  position:relative!important;
+  z-index:10!important;
+}
