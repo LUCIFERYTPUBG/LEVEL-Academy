@@ -45,3 +45,9 @@
 @media(max-width:1050px){.brand-full-logo{width:95px;max-height:64px}}
 @media(max-width:760px){.brand{padding:2px 3px;border-radius:6px}.brand-full-logo{width:76px;max-height:52px}.footer .brand-full-logo{width:95px}}
 @media(max-width:390px){.brand-full-logo{width:68px;max-height:46px}}
+
+/* Transparent logo background: preserve the actual page theme behind it */
+.brand{background:transparent!important;border-color:transparent!important;box-shadow:none!important;padding:0!important}
+.brand:hover{background:transparent!important;box-shadow:none!important}
+.brand-full-logo{background:transparent!important;mix-blend-mode:multiply}
+[data-theme=dark] .brand-full-logo{mix-blend-mode:screen}
