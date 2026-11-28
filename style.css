@@ -1235,3 +1235,10 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 /* Extend the anime artwork upward so it continues behind the stats row ("O'zbek tilida") */
 .courses::before{top:-245px!important;bottom:-70px!important;background-position:center 48%!important;}
 @media(max-width:760px){.courses::before{top:-205px!important;bottom:-50px!important;background-position:60% 48%!important;}}
+
+
+/* Keep the extended anime background behind the stats content */
+.stats{position:relative!important;z-index:3!important;}
+.stats .stat{position:relative!important;z-index:4!important;}
+.courses{isolation:isolate!important;}
+.courses::before{z-index:-1!important;}
