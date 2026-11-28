@@ -1760,3 +1760,48 @@ html[data-theme="light"] .cta > p:not(.section-kicker) {
 html[data-theme="light"] .cta h2 em {
   color: #ff4776 !important;
 }
+
+
+/* HERO STACKING FIX: in light mode keep the artwork strictly behind the copy/CTA.
+   The hero artwork is a background layer, never a foreground element. */
+.hero.section-wrap{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:visible!important;
+}
+.hero-background-image{
+  position:absolute!important;
+  z-index:0!important;
+  pointer-events:none!important;
+  top:0!important;
+  bottom:0!important;
+  height:100%!important;
+  opacity:.9!important;
+}
+.hero:before{
+  z-index:1!important;
+  pointer-events:none!important;
+}
+.hero-copy{
+  position:relative!important;
+  z-index:2!important;
+}
+.hero .hero-buttons,
+.hero .hero-buttons .button{
+  position:relative!important;
+  z-index:3!important;
+  visibility:visible!important;
+  opacity:1!important;
+}
+html[data-theme="light"] .hero-background-image{
+  opacity:.9!important;
+  filter:none!important;
+  mix-blend-mode:normal!important;
+}
+html[data-theme="light"] .hero:before{
+  background:linear-gradient(90deg,rgba(16,5,11,.96) 0%,rgba(22,5,13,.84) 36%,rgba(26,5,14,.48) 68%,rgba(20,4,11,.16) 100%),linear-gradient(0deg,rgba(18,4,11,.68),transparent 55%)!important;
+}
+@media(min-width:761px){
+  .hero.section-wrap{padding-bottom:clamp(58px,6vw,86px)!important;}
+  .hero .hero-buttons{margin-top:30px!important;}
+}
