@@ -1805,3 +1805,14 @@ html[data-theme="light"] .hero:before{
   .hero.section-wrap{padding-bottom:clamp(58px,6vw,86px)!important;}
   .hero .hero-buttons{margin-top:30px!important;}
 }
+
+
+/* Definitive hero layer order: artwork < tint overlay < content. */
+.hero.section-wrap{isolation:isolate!important;position:relative!important;}
+.hero-background-image{z-index:-2!important;pointer-events:none!important;}
+.hero:before{z-index:-1!important;pointer-events:none!important;}
+.hero-copy{position:relative!important;z-index:5!important;}
+.hero .hero-buttons{position:relative!important;z-index:8!important;}
+.hero .hero-buttons .button{position:relative!important;z-index:9!important;}
+html[data-theme="light"] .hero-background-image{z-index:-2!important;opacity:.92!important;filter:none!important;mix-blend-mode:normal!important;}
+html[data-theme="light"] .hero:before{z-index:-1!important;}
