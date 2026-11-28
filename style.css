@@ -2123,3 +2123,10 @@ html[data-theme="dark"] .site-header{
  .site-header{height:70px!important;min-height:70px!important;padding:0 17px!important;background-position:center center!important;background-size:cover!important;}
  .site-header .brand-full-logo{width:54px!important;max-height:58px!important;}
 }
+
+
+/* Header brand mark: clean white logo on the anime header artwork */
+.site-header .brand-full-logo{
+  filter:brightness(0) invert(1) drop-shadow(0 0 5px rgba(255,255,255,.18))!important;
+  mix-blend-mode:normal!important;
+}
