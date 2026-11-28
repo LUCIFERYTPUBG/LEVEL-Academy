@@ -570,3 +570,49 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   .hero-mountain-visual{height:clamp(230px,64vw,330px)!important;margin-top:4px!important;border-radius:18px}
   .hero-mountain-art{width:100%!important;height:100%!important;max-width:100%!important;transform:none!important;border-radius:18px}
 }
+
+
+/* Hero background artwork: cover the copy and CTA area, not a separate side card */
+.hero{
+  display:block!important;
+  min-height:unset!important;
+  padding:clamp(48px,6vw,86px) 0 clamp(42px,5vw,72px)!important;
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:hidden!important;
+}
+.hero-background-image{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:none!important;
+  object-fit:cover!important;
+  object-position:68% center!important;
+  z-index:-2!important;
+  display:block!important;
+  border-radius:26px!important;
+  opacity:.9;
+}
+.hero:before{
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  z-index:-1!important;
+  pointer-events:none!important;
+  border-radius:26px!important;
+  background:linear-gradient(90deg,rgba(16,5,11,.97) 0%,rgba(22,5,13,.88) 36%,rgba(26,5,14,.48) 68%,rgba(20,4,11,.18) 100%),linear-gradient(0deg,rgba(18,4,11,.7),transparent 50%)!important;
+}
+.hero-copy{width:min(100%,760px)!important;max-width:760px!important;position:relative!important;z-index:2!important}
+.hero h1{max-width:700px!important}
+.hero-text{max-width:600px!important}
+.hero-buttons,.hero-points{position:relative!important;z-index:2!important}
+.hero-visual.hero-mountain-visual{display:none!important}
+@media(max-width:760px){
+ .hero{padding:38px 0 36px!important;min-height:unset!important}
+ .hero-background-image{object-position:66% center!important;border-radius:18px!important;opacity:.72!important}
+ .hero:before{border-radius:18px!important;background:linear-gradient(90deg,rgba(16,5,11,.94),rgba(20,5,13,.72) 70%,rgba(20,5,13,.45)),linear-gradient(0deg,rgba(18,4,11,.72),transparent 60%)!important}
+ .hero-copy{width:100%!important;max-width:100%!important}
+ .hero h1{max-width:100%!important}
+ .hero-text{max-width:100%!important}
+}
