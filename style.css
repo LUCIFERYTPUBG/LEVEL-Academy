@@ -939,3 +939,9 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 .course-card.course-red p{position:relative!important;z-index:2!important;flex:0 0 auto!important;min-height:0!important;margin:0 0 10px!important;}
 .course-card.course-red .course-bottom{margin-top:auto!important;}
 @media(max-width:760px){.course-card.course-red{padding:18px!important}.course-card.course-red .course-art.art-computer{flex-basis:125px!important;height:125px!important;min-height:125px!important}.course-card.course-red .course-art.art-computer img{width:100%!important;height:100%!important}.course-card.course-red h3{font-size:17px!important}}
+
+
+/* Final image-fit fix: display the full computer artwork without cropping */
+.course-card.course-red .course-art.art-computer{overflow:visible!important;height:auto!important;min-height:0!important;flex:0 0 auto!important;aspect-ratio:auto!important;padding:0!important;}
+.course-card.course-red .course-art.art-computer img{display:block!important;width:100%!important;height:auto!important;max-width:100%!important;max-height:none!important;object-fit:contain!important;object-position:center!important;margin:0 auto!important;}
+@media(max-width:760px){.course-card.course-red .course-art.art-computer{width:100%!important}.course-card.course-red .course-art.art-computer img{width:100%!important;height:auto!important}}
