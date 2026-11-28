@@ -1064,3 +1064,20 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 
 /* AI course card: add a little breathing room below the illustration */
 .course-card.course-purple h3{margin-top:16px!important;}
+
+
+/* Light theme: remove the dark/magenta halo around the Office illustration */
+[data-theme="light"] .course-card.course-blue .art-office img{
+  filter:none!important;
+  mix-blend-mode:multiply!important;
+  opacity:1!important;
+}
+[data-theme="light"] .course-card.course-blue .art-office:before{
+  opacity:0!important;
+  background:none!important;
+  filter:none!important;
+}
+[data-theme="light"] .course-card.course-blue:after{
+  opacity:.035!important;
+  filter:blur(48px)!important;
+}
