@@ -2261,3 +2261,28 @@ html[data-theme="dark"] .site-header{
     border-radius:16px!important;
   }
 }
+
+/* SITE-WIDE anime nightscape background */
+body:before{
+  background:
+    linear-gradient(180deg,rgba(14,4,9,.76) 0%,rgba(16,5,11,.68) 38%,rgba(16,5,11,.82) 72%,rgba(16,5,11,.94) 100%),
+    url("assets/level_academy_anime_global_bg.png") center center/cover no-repeat!important;
+  background-attachment:fixed!important;
+}
+[data-theme="light"] body:before{
+  background:
+    linear-gradient(180deg,rgba(247,241,241,.82) 0%,rgba(247,241,241,.72) 42%,rgba(247,241,241,.86) 78%,rgba(247,241,241,.96) 100%),
+    url("assets/level_academy_anime_global_bg.png") center center/cover no-repeat!important;
+  background-attachment:fixed!important;
+}
+/* Use the new global artwork consistently behind the course section too */
+.courses::before{
+  background:
+    linear-gradient(180deg,rgba(16,7,11,.88) 0%,rgba(16,7,11,.52) 28%,rgba(16,7,11,.58) 68%,rgba(16,7,11,.94) 100%),
+    url("assets/level_academy_anime_global_bg.png") center 46%/cover no-repeat!important;
+}
+[data-theme="light"] .courses::before{
+  background:
+    linear-gradient(180deg,rgba(247,241,241,.90),rgba(247,241,241,.70) 28%,rgba(247,241,241,.76) 68%,rgba(247,241,241,.96)),
+    url("assets/level_academy_anime_global_bg.png") center 46%/cover no-repeat!important;
+}
