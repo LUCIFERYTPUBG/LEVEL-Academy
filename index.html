@@ -18,8 +18,16 @@
 <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M4.93 4.93l1.56 1.56m11.02 11.02 1.56 1.56M2 12h2.2m15.6 0H22M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56"/></svg>
 <svg class="icon-moon" viewBox="0 0 24 24"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"/><path class="moon-star" d="m17.7 3 .45 1.35L19.5 4.8l-1.35.45L17.7 6.6l-.45-1.35L15.9 4.8l1.35-.45Z"/></svg>
 </span></button>
-<a class="login" href="#start"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3H4.5A1.5 1.5 0 0 0 3 4.5v11A1.5 1.5 0 0 0 4.5 17H10M7.5 10h9m-3.5-3.5L17 10l-4 3.5"/></svg><span>Kirish</span></a>
-<a class="signup" href="#start"><span>Ro‘yxatdan o‘tish</span><i class="signup-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/><path class="spark" d="m4 3 .6 1.4L6 5l-1.4.6L4 7l-.6-1.4L2 5l1.4-.6Z"/></svg></i></a>
+<div class="account-menu">
+<button class="account-toggle" id="accountToggle" type="button" aria-label="Hisob menyusini ochish" aria-expanded="false" aria-haspopup="true" title="Kirish / Ro‘yxatdan o‘tish">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5.2 19c.8-3 3.1-4.7 6.8-4.7s6 1.7 6.8 4.7"/><path class="account-chevron" d="m9 21 3 0 3-3"/></svg>
+<span class="account-label">Hisob</span><i aria-hidden="true">⌄</i>
+</button>
+<div class="account-dropdown" id="accountDropdown" role="menu" hidden>
+<a href="#start" role="menuitem"><span class="account-option-icon">↪</span><span><b>Kirish</b><small>Hisobingizga kiring</small></span></a>
+<a href="#start" role="menuitem"><span class="account-option-icon">✦</span><span><b>Ro‘yxatdan o‘tish</b><small>Yangi hisob yarating</small></span></a>
+</div>
+</div>
 <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish" type="button">☰</button>
 </div>
 </header>
