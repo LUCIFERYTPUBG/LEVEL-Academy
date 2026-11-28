@@ -799,42 +799,34 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 @media(max-width:340px){.stats .stat small{display:none!important}.stats .stat{padding:10px 1px!important}}
 
 
-/* Soft upward lamp-like glow behind the four stats — no cards or divider lines */
+/* One cohesive upward light bloom under the stats row */
 .stats{
   position:relative!important;
   isolation:isolate!important;
   overflow:visible!important;
+  z-index:0!important;
 }
 .stats:before{
-  left:-8%!important;right:-8%!important;bottom:-58px!important;
-  height:170px!important;
-  background:radial-gradient(ellipse at 50% 100%,rgba(239,38,100,.30) 0%,rgba(201,20,76,.18) 28%,rgba(148,12,55,.08) 52%,transparent 76%)!important;
-  filter:blur(24px)!important;
-  opacity:.95!important;
+  content:""!important;
+  position:absolute!important;
+  z-index:0!important;
+  pointer-events:none!important;
+  left:-12%!important;
+  right:-12%!important;
+  bottom:-72px!important;
+  height:210px!important;
+  border-radius:50%!important;
+  background:radial-gradient(ellipse at 50% 0%,rgba(255,45,112,.24) 0%,rgba(230,27,91,.17) 25%,rgba(176,20,67,.09) 48%,transparent 74%)!important;
+  filter:blur(28px)!important;
+  opacity:1!important;
 }
 .stats .stat{
   position:relative!important;
-  isolation:isolate!important;
+  z-index:1!important;
+  isolation:auto!important;
 }
-.stats .stat:before{
-  content:"";
-  position:absolute;
-  z-index:-1;
-  left:50%;
-  bottom:-25px;
-  width:155%;
-  height:135px;
-  transform:translateX(-50%);
-  pointer-events:none;
-  background:radial-gradient(ellipse at 50% 100%,rgba(240,43,104,.22) 0%,rgba(214,33,91,.12) 34%,transparent 72%);
-  filter:blur(22px);
-}
-.stats .stat:nth-child(1):before{background:radial-gradient(ellipse at 50% 100%,rgba(255,255,255,.14),rgba(255,255,255,.06) 32%,transparent 72%)}
-.stats .stat:nth-child(2):before{background:radial-gradient(ellipse at 50% 100%,rgba(99,216,255,.17),rgba(99,216,255,.07) 32%,transparent 72%)}
-.stats .stat:nth-child(3):before{background:radial-gradient(ellipse at 50% 100%,rgba(255,196,91,.17),rgba(255,196,91,.07) 32%,transparent 72%)}
-.stats .stat:nth-child(4):before{background:radial-gradient(ellipse at 50% 100%,rgba(216,165,255,.17),rgba(216,165,255,.07) 32%,transparent 72%)}
-.stats .stat-symbol{position:relative;filter:drop-shadow(0 0 8px currentColor)!important}
+.stats .stat:before{content:none!important;display:none!important}
+.stats .stat-symbol{filter:drop-shadow(0 0 7px currentColor)!important}
 @media(max-width:760px){
-  .stats:before{bottom:-48px!important;height:145px!important;filter:blur(22px)!important}
-  .stats .stat:before{bottom:-28px;width:180%;height:120px;filter:blur(20px)}
+  .stats:before{left:-8%!important;right:-8%!important;bottom:-58px!important;height:170px!important;filter:blur(24px)!important}
 }
