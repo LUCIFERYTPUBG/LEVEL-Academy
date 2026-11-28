@@ -2162,3 +2162,31 @@ html[data-theme="dark"] .site-header{
   .feature-section{padding:32px 18px 42px!important;border-radius:16px!important;}
   .feature-section::before{background-position:42% center!important;}
 }
+
+
+/* Full-bleed anime artwork: extend the feature section to viewport edges */
+.feature-section{
+  width:100vw!important;
+  max-width:none!important;
+  margin-left:calc(50% - 50vw)!important;
+  margin-right:calc(50% - 50vw)!important;
+  padding-left:max(36px,calc((100vw - 1220px)/2))!important;
+  padding-right:max(36px,calc((100vw - 1220px)/2))!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+.feature-section::before{
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  border-radius:0!important;
+  background-size:cover!important;
+  background-position:center center!important;
+}
+@media(max-width:760px){
+  .feature-section{
+    padding-left:19px!important;
+    padding-right:19px!important;
+  }
+  .feature-section::before{background-position:46% center!important;}
+}
