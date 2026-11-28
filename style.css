@@ -2206,3 +2206,64 @@ html[data-theme="dark"] .site-header::before{
     background-position:center center!important;
   }
 }
+
+
+/* 2026-11-28 HEADER RESTORE — fix clipped/washed-out navigation.
+   The uploaded panorama was being stretched into a tiny 55px header and
+   layered over the real navigation. Keep the actual HTML header intact. */
+.site-header{
+  height:82px!important;
+  min-height:82px!important;
+  padding:0 max(36px,calc((100vw - 1220px)/2))!important;
+  display:flex!important;
+  align-items:center!important;
+  overflow:visible!important;
+  isolation:auto!important;
+  background:var(--glass)!important;
+  backdrop-filter:blur(24px)!important;
+  border-bottom:1px solid var(--line)!important;
+}
+.site-header::before{
+  content:none!important;
+  display:none!important;
+  background-image:none!important;
+}
+.site-header .brand{
+  flex:0 0 auto!important;
+  min-width:0!important;
+  display:flex!important;
+  align-items:center!important;
+  height:100%!important;
+}
+.site-header .brand-full-logo{
+  display:block!important;
+  width:64px!important;
+  height:auto!important;
+  max-height:64px!important;
+  object-fit:contain!important;
+  background:transparent!important;
+}
+.site-header .nav-links,
+.site-header .nav-actions,
+.site-header .desktop-auth{
+  position:relative!important;
+  z-index:5!important;
+  visibility:visible!important;
+  opacity:1!important;
+}
+@media(max-width:760px){
+  .site-header{
+    height:70px!important;
+    min-height:70px!important;
+    padding:0 19px!important;
+    overflow:visible!important;
+  }
+  .site-header .brand-full-logo{
+    width:54px!important;
+    max-height:58px!important;
+  }
+  .site-header::before{
+    content:none!important;
+    display:none!important;
+  }
+}
