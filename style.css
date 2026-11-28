@@ -1617,3 +1617,62 @@ html[data-theme="light"] .stats .stat{
     background-position:center,center 48%!important;
   }
 }
+
+
+/* FINAL BACKGROUND FIX — one continuous anime image behind stats + courses.
+   Remove duplicated pseudo backgrounds, pale washes, and curved masks. */
+html[data-theme="light"] .stats::before,
+[data-theme="light"] .stats::before {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+
+html[data-theme="light"] .courses::before,
+[data-theme="light"] .courses::before {
+  content: "" !important;
+  position: absolute !important;
+  top: -360px !important;
+  bottom: -100px !important;
+  left: 50% !important;
+  width: 100vw !important;
+  height: auto !important;
+  transform: translateX(-50%) !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(28, 5, 17, .62) 0%,
+      rgba(35, 5, 19, .28) 18%,
+      rgba(35, 5, 19, .12) 52%,
+      rgba(35, 5, 19, .38) 84%,
+      rgba(28, 5, 17, .72) 100%
+    ),
+    url("assets/level-anime-background.png") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: center, center 48% !important;
+  background-repeat: no-repeat !important;
+  background-blend-mode: normal !important;
+  opacity: 1 !important;
+  filter: none !important;
+  mix-blend-mode: normal !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+
+html[data-theme="light"] .stats,
+html[data-theme="light"] .stats .stat {
+  background: transparent !important;
+}
+
+@media (max-width: 760px) {
+  html[data-theme="light"] .courses::before,
+  [data-theme="light"] .courses::before {
+    top: -300px !important;
+    bottom: -70px !important;
+    background-position: center, 60% 48% !important;
+  }
+}
