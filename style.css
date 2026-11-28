@@ -1850,3 +1850,24 @@ html[data-theme="light"] .hero .hero-buttons{margin-top:32px!important;}
 @media(max-width:760px){
   html[data-theme="light"] .hero.section-wrap{padding-top:56px!important;}
 }
+
+
+/* Light-mode hero seam: keep the transition line below the full CTA row. */
+@media (min-width: 761px){
+  html[data-theme="light"] .hero.section-wrap{
+    min-height:860px!important;
+    height:auto!important;
+    align-items:start!important;
+    padding-top:clamp(100px,9vw,140px)!important;
+    padding-bottom:180px!important;
+    margin-bottom:0!important;
+  }
+  html[data-theme="light"] .hero .hero-copy{
+    margin-top:0!important;
+    align-self:start!important;
+  }
+  html[data-theme="light"] .hero .hero-buttons{
+    margin-bottom:0!important;
+    transform:none!important;
+  }
+}
