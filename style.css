@@ -1262,3 +1262,36 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
     mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.4) 8%,#000 24%,#000 82%,transparent 100%)!important;
   }
 }
+
+
+/* Theme-aware soft glow at the stats/anime-background join */
+.courses::after{
+  content:"";
+  position:absolute;
+  z-index:0;
+  pointer-events:none;
+  top:-155px;
+  left:50%;
+  transform:translateX(-50%);
+  width:100vw;
+  height:250px;
+  background:radial-gradient(ellipse 48% 62% at 50% 58%,
+    rgba(255,255,255,.22) 0%,
+    rgba(255,245,249,.12) 28%,
+    rgba(255,255,255,.045) 52%,
+    transparent 78%);
+  filter:blur(24px);
+  opacity:.9;
+}
+.courses>.section-heading,.courses>.course-grid{position:relative;z-index:1;}
+[data-theme="light"] .courses::after{
+  background:radial-gradient(ellipse 48% 62% at 50% 58%,
+    rgba(226,24,73,.25) 0%,
+    rgba(209,15,63,.15) 28%,
+    rgba(180,0,45,.06) 52%,
+    transparent 78%);
+  opacity:1;
+}
+@media(max-width:760px){
+  .courses::after{top:-125px;height:210px;width:100vw;filter:blur(20px);}
+}
