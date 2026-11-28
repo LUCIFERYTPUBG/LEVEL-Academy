@@ -1042,3 +1042,14 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
     height:100%!important;
   }
 }
+
+
+/* Add a little breathing room between the Office Programs artwork and its text */
+.course-card.course-blue h3{
+  margin-top:14px!important;
+}
+@media(max-width:760px){
+  .course-card.course-blue h3{
+    margin-top:12px!important;
+  }
+}
