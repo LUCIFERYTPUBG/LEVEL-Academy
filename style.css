@@ -2140,3 +2140,34 @@ html[data-theme="light"] .site-header::before{
     background-size:auto 150px!important;
   }
 }
+
+
+/* 2026-11-28: Keep both theme header artworks fitted to the exact same header box.
+   Do not use cover/auto-height here: the light artwork is a full scene while the
+   dark artwork is a panoramic strip, so cover crops them at different positions. */
+.site-header{
+  height:82px!important;
+  min-height:82px!important;
+}
+.site-header::before,
+html[data-theme="light"] .site-header::before,
+html[data-theme="dark"] .site-header::before{
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  background-size:100% 100%!important;
+  background-position:center center!important;
+  background-repeat:no-repeat!important;
+}
+@media(max-width:760px){
+  .site-header{
+    height:70px!important;
+    min-height:70px!important;
+  }
+  .site-header::before,
+  html[data-theme="light"] .site-header::before,
+  html[data-theme="dark"] .site-header::before{
+    background-size:100% 100%!important;
+    background-position:center center!important;
+  }
+}
