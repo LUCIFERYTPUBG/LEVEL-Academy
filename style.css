@@ -2130,3 +2130,35 @@ html[data-theme="dark"] .site-header{
   filter:brightness(0) invert(1) drop-shadow(0 0 5px rgba(255,255,255,.18))!important;
   mix-blend-mode:normal!important;
 }
+
+
+/* LEVEL Academy: anime artwork for the learning-experience section */
+.feature-section{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:hidden!important;
+  padding:64px 36px 86px!important;
+  border-radius:24px!important;
+  margin-bottom:100px!important;
+}
+.feature-section::before{
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  z-index:-1!important;
+  pointer-events:none!important;
+  background:
+    linear-gradient(90deg,rgba(16,7,11,.92) 0%,rgba(16,7,11,.78) 38%,rgba(16,7,11,.62) 100%),
+    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_learning_anime_bg.png") center/cover no-repeat!important;
+  opacity:1!important;
+}
+.feature-section .feature-heading,
+.feature-section .feature-list{position:relative!important;z-index:1!important;}
+@media(max-width:900px){
+  .feature-section{padding:42px 24px 58px!important;margin-bottom:70px!important;}
+  .feature-section::before{background-position:center!important;}
+}
+@media(max-width:600px){
+  .feature-section{padding:32px 18px 42px!important;border-radius:16px!important;}
+  .feature-section::before{background-position:42% center!important;}
+}
