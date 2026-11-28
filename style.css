@@ -1004,3 +1004,41 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   .course-card.course-blue h3{font-size:17px!important}
   .course-card.course-blue p{font-size:11px!important}
 }
+
+
+/* Office Programs 3D artwork: show the complete image, never crop it */
+.course-card.course-blue .art-office{
+  position:relative!important;
+  width:100%!important;
+  height:138px!important;
+  min-height:138px!important;
+  flex:0 0 138px!important;
+  display:grid!important;
+  place-items:center!important;
+  overflow:visible!important;
+  margin:0 0 8px!important;
+}
+.course-card.course-blue .art-office img{
+  display:block!important;
+  position:relative!important;
+  z-index:1!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  margin:0 auto!important;
+  filter:drop-shadow(0 12px 20px rgba(237,35,111,.20))!important;
+}
+@media(max-width:760px){
+  .course-card.course-blue .art-office{
+    height:132px!important;
+    min-height:132px!important;
+    flex-basis:132px!important;
+  }
+  .course-card.course-blue .art-office img{
+    width:100%!important;
+    height:100%!important;
+  }
+}
