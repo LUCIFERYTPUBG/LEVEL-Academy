@@ -518,3 +518,23 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 @media(prefers-reduced-motion:reduce){
  .hero-visual .glass-cube,.hero-visual .orbit,.hero-visual .orbit-two,.hero-visual .floating-chip{animation:none!important}
 }
+
+
+/* Static premium mountain landscape hero artwork */
+.hero-mountain-visual{
+ position:relative!important;height:clamp(390px,44vw,560px)!important;min-width:0;
+ overflow:hidden;isolation:isolate;display:grid;place-items:center;
+ background:radial-gradient(ellipse at 68% 46%,#9d123a22 0%,transparent 58%);
+}
+.hero-mountain-visual:before{
+ content:"";position:absolute;inset:4% 0 0;z-index:1;pointer-events:none;
+ background:radial-gradient(ellipse at 68% 50%,#e72a6425 0%,transparent 48%),linear-gradient(180deg,transparent 45%,var(--bg) 100%);
+}
+.hero-mountain-art{display:block;width:100%;height:100%;max-width:100%;object-fit:contain;position:relative;z-index:0;filter:drop-shadow(0 18px 32px #0004)}
+.hero-mountain-visual .visual-caption{z-index:2;bottom:8px}
+@media(max-width:760px){
+ .hero-mountain-visual{height:clamp(280px,82vw,360px)!important;margin-top:-12px}
+ .hero-mountain-art{width:112%;max-width:none;transform:translateX(-4%)}
+ .hero-mountain-visual .visual-caption{left:5%;right:5%;font-size:7px}
+}
+@media(prefers-reduced-motion:reduce){.hero-mountain-art{animation:none!important}}
