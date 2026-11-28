@@ -1230,3 +1230,8 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 .courses>.section-heading,.courses>.course-grid{position:relative;z-index:1;}
 [data-theme="light"] .courses::before{background:linear-gradient(180deg,rgba(247,241,241,.92),rgba(247,241,241,.72) 25%,rgba(247,241,241,.72) 65%,rgba(247,241,241,.96)),url("assets/level-anime-background.png") center 46%/cover no-repeat;opacity:.82;}
 @media(max-width:760px){.courses::before{top:-36px;bottom:-36px;background-position:62% center;}}
+
+
+/* Extend the anime artwork upward so it continues behind the stats row ("O'zbek tilida") */
+.courses::before{top:-245px!important;bottom:-70px!important;background-position:center 48%!important;}
+@media(max-width:760px){.courses::before{top:-205px!important;bottom:-50px!important;background-position:60% 48%!important;}}
