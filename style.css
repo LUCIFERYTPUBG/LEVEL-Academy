@@ -2711,3 +2711,78 @@ body:before{
  .footer-brand-slogan{font-size:12px!important}
  .footer-nav{gap:10px 16px!important}
 }
+
+/* Anime-inspired auth buttons: softer pill corners, sakura glow and clean edge detail */
+.site-header .nav-actions .login,
+.site-header .nav-actions .signup{
+  border-radius:19px!important;
+  border-width:1px!important;
+  position:relative!important;
+  overflow:hidden!important;
+  isolation:isolate!important;
+  transform:translateZ(0);
+  transition:transform .28s cubic-bezier(.2,.8,.2,1),
+    box-shadow .3s ease,border-color .3s ease,filter .3s ease!important;
+}
+.site-header .nav-actions .login{
+  background:
+    radial-gradient(ellipse at 12% 0%,rgba(255,70,126,.15),transparent 56%),
+    linear-gradient(145deg,rgba(48,14,29,.96),rgba(23,7,15,.94))!important;
+  border-color:rgba(240,59,101,.48)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.09),
+    0 5px 18px rgba(130,0,38,.18)!important;
+}
+.site-header .nav-actions .signup{
+  background:
+    radial-gradient(ellipse at 85% 0%,rgba(255,177,204,.28),transparent 46%),
+    linear-gradient(120deg,#9b002c 0%,#d20d49 58%,#f03b65 100%)!important;
+  border-color:rgba(255,133,169,.66)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),
+    inset 0 -2px 0 rgba(75,0,25,.24),
+    0 8px 24px rgba(208,13,73,.28)!important;
+}
+.site-header .nav-actions .login:after{
+  content:"✦"!important;
+  position:absolute!important;right:8px!important;bottom:4px!important;
+  z-index:0!important;font-size:8px!important;line-height:1!important;
+  color:#ff8cae!important;opacity:.72!important;
+  text-shadow:0 0 8px #ff3b70!important;pointer-events:none!important;
+}
+.site-header .nav-actions .signup:after{
+  content:""!important;position:absolute!important;
+  left:9px!important;right:9px!important;top:3px!important;height:1px!important;
+  z-index:0!important;pointer-events:none!important;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.48),transparent)!important;
+}
+.site-header .nav-actions .login span,
+.site-header .nav-actions .login svg,
+.site-header .nav-actions .signup span,
+.site-header .nav-actions .signup i{
+  position:relative!important;z-index:2!important;
+}
+.site-header .nav-actions .login:hover,
+.site-header .nav-actions .signup:hover{
+  transform:translateY(-2px)!important;filter:saturate(1.12)!important;
+}
+.site-header .nav-actions .login:hover{
+  border-color:#ff7298!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),
+    0 0 0 2px rgba(240,59,101,.08),0 9px 25px rgba(190,0,55,.26)!important;
+}
+.site-header .nav-actions .signup:hover{
+  border-color:#ffb1c8!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),
+    0 0 0 2px rgba(255,80,130,.12),0 13px 32px rgba(208,13,73,.42)!important;
+}
+.site-header .nav-actions .login:active,
+.site-header .nav-actions .signup:active{
+  transform:scale(.965)!important;
+}
+@media(max-width:760px){
+ .site-header .nav-actions .login,
+ .site-header .nav-actions .signup{border-radius:16px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .site-header .nav-actions .login,
+ .site-header .nav-actions .signup{transition:none!important}
+}
