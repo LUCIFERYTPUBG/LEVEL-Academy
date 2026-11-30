@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uz" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10070b">
+<title>Mening progressim — LEVEL Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261129-mobile-footer-layout">
+<link rel="stylesheet" href="dashboard.css?v=20261201-progress-dashboard">
+</head>
+<body class="student-dashboard">
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="grain"></div>
+<header class="site-header dashboard-header">
+<a class="brand" href="index.html"><img src="assets/level-academy-logo-white.svg" alt="LEVEL Academy" class="brand-full-logo"></a>
+<nav class="nav-links"><a href="index.html">Bosh sahifa</a><a href="courses.html">Kurslar</a><a class="active" href="dashboard.html">Progressim</a></nav>
+<div class="nav-actions"><a class="button button-primary" href="courses.html">Darsni davom ettirish <span class="arrow">↗</span></a><button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish">☰</button></div>
+</header>
+<main class="dashboard-main section-wrap">
+<section class="dashboard-welcome">
+<div><p class="section-kicker">SHAXSIY KABINET</p><h1>Bilim sari <em>qadamlaringiz.</em></h1><p class="dashboard-subtitle">O‘rganish jarayoningiz va natijalaringizni shu yerdan kuzating.</p></div>
+<div class="dashboard-welcome-art"><span>LEVEL</span><b>ACADEMY</b><i>YOUR NEXT LEVEL</i></div>
+</section>
+<section class="dashboard-stats" aria-label="Umumiy statistika">
+<article class="dashboard-stat"><span class="stat-icon">▤</span><b id="statCourses">3</b><small>Kurslar</small></article>
+<article class="dashboard-stat"><span class="stat-icon">▶</span><b id="statLessons">0</b><small>Bajarilgan darslar</small></article>
+<article class="dashboard-stat"><span class="stat-icon">◉</span><b id="statProgress">0%</b><small>Umumiy progress</small></article>
+</section>
+<section class="dashboard-grid">
+<article class="dashboard-panel progress-panel">
+<div class="dashboard-panel-heading"><div><p class="section-kicker">RIVOJLANISH</p><h2>O‘quv progressi</h2></div><a href="courses.html">Kurslar ↗</a></div>
+<div id="progressCourses" class="progress-course-list"></div>
+</article>
+<article class="dashboard-panel next-panel">
+<div class="dashboard-panel-heading"><div><p class="section-kicker">DAVOM ETING</p><h2>Keyingi dars</h2></div></div>
+<div class="next-lesson-art"><span>LEVEL ACADEMY</span><b>Bilimni<br>amaliyotga<br>aylantiring.</b><i>LEARN · PRACTICE · GROW</i></div>
+<h3 id="nextCourseName">Kursni tanlang</h3><p id="nextLessonName">O‘rganishni boshlash uchun kurslar bo‘limiga o‘ting.</p>
+<a class="button button-primary dashboard-continue" href="courses.html">Kursni davom ettirish <span class="arrow">↗</span></a>
+</article>
+</section>
+<section class="dashboard-bottom-grid">
+<article class="dashboard-panel"><div class="dashboard-panel-heading"><div><p class="section-kicker">TARIX</p><h2>Bajarilgan darslar</h2></div></div><div id="completedLessons" class="completed-list"><p class="empty-progress">Hali darslar bajarilmadi. Birinchi darsingizni boshlang!</p></div></article>
+<article class="dashboard-panel achievement-panel"><p class="section-kicker">YANGI MARRALAR</p><h2>Har bir dars<br><em>yangi imkoniyat.</em></h2><div class="achievement-medal">✦</div><p>Kurslarni yakunlang, testlardan o‘ting va bilimlaringizni sertifikat bilan tasdiqlang.</p><a href="courses.html">Kurslarni ko‘rish ↗</a></article>
+</section>
+</main>
+<footer class="footer section-wrap dashboard-footer"><a class="brand footer-brand" href="index.html"><img src="assets/level-academy-logo-white.svg" alt="LEVEL Academy" class="brand-full-logo"><span class="footer-brand-slogan">Imkoniyatlar <em>bir manzilda.</em></span></a><span class="copyright">© <span id="year"></span> LEVEL Academy</span></footer>
+<script src="dashboard.js?v=20261201-progress-dashboard"></script>
+</body></html>
