@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uz" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10070b">
+<title>Kurslar — LEVEL Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261129-mobile-footer-layout">
+<link rel="stylesheet" href="courses.css?v=20261201-course-stage1">
+</head>
+<body class="learning-page">
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="grain"></div>
+<header class="site-header learning-header">
+<a class="brand" href="index.html" aria-label="LEVEL Academy bosh sahifa"><img src="assets/level-academy-logo-white.svg" alt="LEVEL Academy" class="brand-full-logo"></a>
+<nav class="nav-links learning-nav"><a href="index.html">Bosh sahifa</a><a class="active" href="courses.html">Kurslar</a><a href="index.html#features">Imkoniyatlar</a></nav>
+<div class="nav-actions"><a class="button button-primary learning-header-cta" href="#courseList">Kursni tanlash <span class="arrow">↗</span></a><button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish">☰</button></div>
+</header>
+<main class="learning-main">
+<section class="learning-intro section-wrap">
+<div class="eyebrow"><span class="eyebrow-dot"></span> LEVEL ACADEMY · TA’LIM MARKAZI</div>
+<h1>Bilimni <em>amaliyotga</em><br>aylantiring.</h1>
+<p>Kursni tanlang, darslarni ketma-ket o‘rganing va o‘z rivojlanishingizni kuzatib boring.</p>
+<div class="learning-summary"><span><b>03</b> yo‘nalish</span><span><b>40+</b> rejalashtirilgan dars</span><span><b>100%</b> o‘z sur’atingizda</span></div>
+</section>
+<section class="course-catalog section-wrap" id="courseList">
+<div class="section-heading"><div><p class="section-kicker">KURS KATALOGI</p><h2>Keyingi <em>bosqichingiz.</em></h2></div><span class="catalog-note">Yo‘nalishni tanlang ↘</span></div>
+<div class="learning-course-grid" id="learningCourseGrid"></div>
+</section>
+<section class="lesson-workspace section-wrap" id="lessonWorkspace" hidden>
+<div class="workspace-top"><button class="back-courses" id="backCourses" type="button">← <span>Kurslarga qaytish</span></button><div class="workspace-course-name" id="workspaceCourseName"></div></div>
+<div class="workspace-layout">
+<div class="lesson-main">
+<div class="lesson-video" id="lessonVideo">
+<div class="video-orbit"></div><div class="video-play-mark">▶</div><span class="video-label">LEVEL ACADEMY · VIDEO DARS</span><p>Video dars materiali<br><small>Video havolasi admin tomonidan qo‘shiladi</small></p>
+</div>
+<div class="lesson-title-row"><div><p class="section-kicker" id="lessonEyebrow">1-DARS</p><h2 id="lessonTitle">Dars nomi</h2></div><button class="complete-lesson" id="completeLesson" type="button">✓ Darsni tugatdim</button></div>
+<p class="lesson-description" id="lessonDescription"></p>
+<div class="lesson-tabs" role="tablist"><button class="lesson-tab active" data-tab="about" role="tab">Dars haqida</button><button class="lesson-tab" data-tab="materials" role="tab">Materiallar</button><button class="lesson-tab" data-tab="questions" role="tab">Savollar</button></div>
+<div class="lesson-tab-content" id="lessonTabContent"></div>
+<div class="lesson-bottom-nav"><button id="prevLesson" type="button">← Oldingi dars</button><button id="nextLesson" type="button">Keyingi dars →</button></div>
+</div>
+<aside class="lesson-sidebar"><div class="sidebar-course-head"><span>KURS DASTURI</span><b id="sidebarProgress">0% bajarildi</b></div><div class="sidebar-progress"><i id="sidebarProgressBar"></i></div><div class="lesson-list" id="lessonList"></div></aside>
+</div>
+</section>
+</main>
+<footer class="footer section-wrap learning-footer"><a class="brand footer-brand" href="index.html"><img src="assets/level-academy-logo-white.svg" alt="LEVEL Academy" class="brand-full-logo"><span class="footer-brand-divider"></span><span class="footer-brand-slogan"><span>Imkoniyatlar</span> <em>bir manzilda.</em></span></a><nav class="footer-nav"><a href="index.html#courses">Kurslar</a><a href="index.html#about">Haqida</a><a href="index.html#features">Yordam</a><a href="index.html#start">Aloqa</a></nav><span class="copyright">© <span id="year"></span> LEVEL Academy. Barcha huquqlar himoyalangan.</span></footer>
+<script src="courses.js?v=20261201-course-stage1"></script>
+</body></html>
