@@ -69,3 +69,25 @@ if(bottomNav){
   sections.forEach(section=>observer.observe(section));
  }
 }
+
+
+// Mobile header: notification panel and round profile shortcut.
+const notificationToggle=document.getElementById("notificationToggle");
+const notificationPopover=document.getElementById("notificationPopover");
+if(notificationToggle&&notificationPopover){
+ const toggleNotifications=open=>{
+  notificationPopover.hidden=!open;
+  notificationToggle.setAttribute("aria-expanded",String(open));
+ };
+ notificationToggle.addEventListener("click",event=>{
+  event.stopPropagation();
+  toggleNotifications(notificationPopover.hidden);
+ });
+ notificationPopover.addEventListener("click",event=>event.stopPropagation());
+ document.addEventListener("click",event=>{
+  if(!event.target.closest(".nav-actions"))toggleNotifications(false);
+ });
+ document.addEventListener("keydown",event=>{
+  if(event.key==="Escape")toggleNotifications(false);
+ });
+}
