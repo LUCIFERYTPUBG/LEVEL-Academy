@@ -216,3 +216,66 @@ button{font:inherit}
   background:linear-gradient(115deg,#b51e4f,#ed326d)!important;
  }
 }
+
+
+/* Anime-inspired compact mobile bottom navigation */
+.anime-bottom-nav{display:none}
+@media(max-width:760px){
+ body{padding-bottom:calc(112px + env(safe-area-inset-bottom))!important}
+ .anime-bottom-nav{
+  position:fixed!important;display:flex!important;align-items:center!important;
+  left:50%!important;bottom:calc(12px + env(safe-area-inset-bottom))!important;
+  transform:translateX(-50%)!important;width:min(620px,calc(100% - 28px))!important;
+  min-height:76px!important;padding:7px!important;gap:3px!important;
+  z-index:120!important;isolation:isolate!important;overflow:hidden!important;
+  border:1px solid rgba(125,139,255,.72)!important;
+  border-bottom-color:rgba(255,55,96,.92)!important;border-radius:999px!important;
+  background:
+   linear-gradient(90deg,rgba(4,9,27,.88),rgba(7,12,34,.70) 55%,rgba(4,9,27,.86)),
+   url("assets/level-anime-background.png") 70% 58%/cover no-repeat!important;
+  box-shadow:0 10px 32px rgba(0,0,0,.55),0 0 22px rgba(93,93,255,.18),
+   inset 0 1px 0 rgba(255,255,255,.10)!important;
+  backdrop-filter:blur(18px) saturate(1.25)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(1.25)!important;
+ }
+ .anime-bottom-nav:before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;
+  background:linear-gradient(110deg,rgba(255,40,85,.10),transparent 42%,rgba(76,113,255,.12));
+ }
+ .bottom-nav-item{
+  position:relative;display:flex!important;flex:1 1 0!important;min-width:0!important;
+  height:60px!important;align-items:center!important;justify-content:center!important;
+  flex-direction:column!important;gap:3px!important;padding:5px 0!important;
+  border:1px solid transparent!important;border-radius:999px!important;
+  color:#edf1ff!important;text-decoration:none!important;
+  transition:background .22s,box-shadow .22s,transform .22s!important;
+  -webkit-tap-highlight-color:transparent!important;
+ }
+ .bottom-nav-icon{display:grid;place-items:center;width:31px;height:31px}
+ .bottom-nav-icon svg{display:block;width:27px;height:27px;fill:none;stroke:currentColor;
+  stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
+  filter:drop-shadow(0 1px 5px rgba(100,130,255,.24))}
+ .bottom-nav-label{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;
+  white-space:nowrap;font-size:9px;font-weight:600;line-height:1.1;opacity:.84}
+ .bottom-nav-item.is-active{
+  color:#fff!important;background:radial-gradient(ellipse at 50% 45%,rgba(255,43,82,.58),rgba(155,19,56,.24) 72%)!important;
+  border-color:rgba(255,76,115,.30)!important;
+  box-shadow:0 0 18px rgba(255,31,79,.34),inset 0 0 14px rgba(255,54,99,.16)!important;
+ }
+ .bottom-nav-item.is-active .bottom-nav-icon svg{
+  stroke:#fff;filter:drop-shadow(0 0 6px rgba(255,66,105,.9))
+ }
+ .bottom-nav-item.is-active .bottom-nav-label{opacity:1;color:#fff}
+ .bottom-nav-item.is-active:after{
+  content:"";position:absolute;bottom:3px;width:22px;height:2px;border-radius:3px;
+  background:#fff;box-shadow:0 0 9px #ff426b,0 0 15px #ff426b
+ }
+ .bottom-nav-item:active{transform:scale(.94)}
+}
+@media(max-width:380px){
+ .anime-bottom-nav{width:calc(100% - 20px)!important;min-height:70px!important;padding:6px!important}
+ .bottom-nav-item{height:56px!important}
+ .bottom-nav-icon{width:28px;height:28px}
+ .bottom-nav-icon svg{width:24px;height:24px}
+ .bottom-nav-label{font-size:8px}
+}
