@@ -83,3 +83,12 @@
     radial-gradient(ellipse at 90% 4%,#f96cdb 0 3px,transparent 5px)}
 }
 @media(prefers-reduced-motion:reduce){.site-header *{transition:none!important}}
+
+/* Strong moonlit header override — no crimson haze */
+.site-header{background:linear-gradient(180deg,#05091b 0%,#081536 54%,#111d50 100%)!important;border-color:rgba(123,157,255,.48)!important;box-shadow:0 10px 34px rgba(2,5,24,.55),inset 0 -1px 0 rgba(143,170,255,.28)!important}
+.site-header::before{background:radial-gradient(ellipse at 70% 0%,rgba(100,156,255,.3),transparent 30%),radial-gradient(ellipse at 30% 110%,rgba(74,86,255,.48),transparent 42%),linear-gradient(180deg,rgba(5,10,28,.12),rgba(8,18,50,.45))!important}
+.site-header::after{height:30px!important;background:linear-gradient(155deg,transparent 46%,rgba(74,126,255,.8) 47%,rgba(20,46,120,.9) 52%,transparent 53%) 35% 100%/48% 100% no-repeat,linear-gradient(25deg,transparent 46%,rgba(141,104,255,.75) 47%,rgba(24,38,100,.9) 52%,transparent 53%) 68% 100%/42% 100% no-repeat,radial-gradient(ellipse at 14% 10%,#a8c7ff 0 2px,transparent 4px),radial-gradient(ellipse at 86% 8%,#c3a4ff 0 2px,transparent 4px),linear-gradient(90deg,rgba(5,10,28,.1),rgba(8,18,50,.7))!important;opacity:1!important}
+.site-header .desktop-login,.site-header .account-toggle,.site-header .menu-toggle{border-color:rgba(128,157,255,.62)!important;background:rgba(6,15,43,.9)!important}
+.site-header .desktop-signup{background:linear-gradient(115deg,#4f46e5,#8b5cf6)!important;border-color:rgba(190,174,255,.72)!important;box-shadow:0 0 24px rgba(102,91,255,.3)!important}
+.site-header .nav-links a.active:after{background:linear-gradient(90deg,#60a5fa,#c084fc)!important;box-shadow:0 0 14px #8b7cff!important}
+@media(max-width:760px){.site-header{background:linear-gradient(180deg,#05091b,#081536 65%,#111d50)!important}.site-header::after{height:24px!important}}
