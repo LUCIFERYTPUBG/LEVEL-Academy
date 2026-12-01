@@ -43,3 +43,13 @@ img:not(.brand-full-logo){display:none!important}
 .stat-symbol,.section-heading em{color:#d6d6d6!important}
 footer,.site-footer{background:#121212!important;border-color:#363636!important}
 button,a{accent-color:#d0d0d0!important}
+
+/* Clear colored fills and decorative pseudo-art left by earlier themes */
+*,*::before,*::after{background-image:none!important}
+body *{background-color:transparent!important}
+body *::before,body *::after{background:none!important;box-shadow:none!important}
+.site-header,.course-card,.feature-card,.about-card,.stat,.dashboard-card,.auth-card,
+.site-header .desktop-login,.site-header .account-toggle,.site-header .menu-toggle,
+.site-header .desktop-signup,.account-dropdown,.button,.button-primary,.button-ghost{
+  background-color:#202020!important;
+}
