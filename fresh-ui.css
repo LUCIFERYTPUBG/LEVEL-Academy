@@ -185,3 +185,34 @@ button{font:inherit}
  .site-header .nav-links{padding:10px!important}
  .site-header .nav-links a{padding:13px 10px!important}
 }
+
+
+/* Mobile dropdown: show the requested Japanese anime scenery in the menu itself */
+@media(max-width:760px){
+ .site-header .nav-links{
+  background:
+   linear-gradient(90deg,rgba(5,9,25,.72) 0%,rgba(5,9,25,.44) 48%,rgba(5,9,25,.18) 100%),
+   url("assets/level-anime-background.png") 72% 68%/cover no-repeat!important;
+  background-color:#070d25!important;
+  border-color:rgba(104,132,255,.82)!important;
+  border-bottom-color:rgba(255,58,91,.92)!important;
+ }
+ .site-header .nav-links.open{
+  box-shadow:0 20px 48px rgba(0,0,0,.58),0 0 30px rgba(76,108,255,.2)!important;
+ }
+ .site-header .nav-links a{
+  background:rgba(5,10,27,.48)!important;
+  text-shadow:0 2px 8px rgba(0,0,0,.85)!important;
+  border-bottom-color:rgba(172,193,255,.22)!important;
+ }
+ .site-header .nav-links a.active{
+  background:linear-gradient(90deg,rgba(190,35,72,.82),rgba(55,28,69,.48))!important;
+  box-shadow:inset 4px 0 0 #ff405f,0 0 18px rgba(255,45,83,.18)!important;
+ }
+ .site-header .mobile-nav-auth a{
+  background:rgba(6,13,34,.82)!important;
+ }
+ .site-header .mobile-nav-auth a:last-child{
+  background:linear-gradient(115deg,#b51e4f,#ed326d)!important;
+ }
+}
