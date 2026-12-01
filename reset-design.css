@@ -1,0 +1,45 @@
+/* LEVEL Academy — clean visual reset for rebuilding artwork.
+   Layout, page content, navigation and app behavior are intentionally preserved. */
+:root{
+  color-scheme:dark!important;
+  --bg:#101010!important;--bg2:#141414!important;--surface:#181818!important;--surface2:#202020!important;
+  --text:#f2f2f2!important;--muted:#b8b8b8!important;--line:#363636!important;
+  --red:#d0d0d0!important;--red2:#eeeeee!important;--accent:#e0e0e0!important;--gold:#c8c8c8!important;
+  --shadow:none!important;--glass:#171717!important;--hero-grad:none!important;
+}
+html,body{background:#101010!important;background-image:none!important;color:#f2f2f2!important}
+body{background:#101010!important}
+body *{
+  background-image:none!important;
+  box-shadow:none!important;
+  text-shadow:none!important;
+  filter:none!important;
+  border-color:#363636!important;
+}
+body *:not(svg):not(path){color:inherit!important}
+.ambient,.grain,.hero-background-image{display:none!important}
+img:not(.brand-full-logo){display:none!important}
+.site-header{
+  background:#151515!important;
+  background-image:none!important;
+  border-bottom:1px solid #363636!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+}
+.site-header::before,.site-header::after{display:none!important;background:none!important;content:none!important}
+.nav-links a.active::after{background:#bdbdbd!important}
+.site-header .desktop-login,.site-header .account-toggle,.site-header .menu-toggle,
+.site-header .desktop-signup,.account-dropdown,.button,.button-primary,.button-ghost{
+  background:#242424!important;
+  border:1px solid #444!important;
+  color:#f2f2f2!important;
+}
+.course-card,.feature-card,.about-card,.stat,.dashboard-card,.auth-card{
+  background:#181818!important;
+  border:1px solid #363636!important;
+  color:#f2f2f2!important;
+}
+.hero-title-accent,.section-kicker,.eyebrow,.text-link,.course-bottom b,
+.stat-symbol,.section-heading em{color:#d6d6d6!important}
+footer,.site-footer{background:#121212!important;border-color:#363636!important}
+button,a{accent-color:#d0d0d0!important}
