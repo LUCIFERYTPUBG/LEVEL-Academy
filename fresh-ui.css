@@ -296,3 +296,5 @@ button{font:inherit}
  .notification-popover p{margin:9px 0 0!important;color:#aeb9da!important;font-size:12px!important;line-height:1.6!important}
 }
 @media(max-width:380px){.header-icon{width:40px!important;height:40px!important;flex-basis:40px!important}.mobile-header-actions{gap:6px!important}}
+
+@media(min-width:761px){.mobile-header-actions{display:none!important}.notification-popover{display:none!important}}
