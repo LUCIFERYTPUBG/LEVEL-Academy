@@ -298,3 +298,24 @@ button{font:inherit}
 @media(max-width:380px){.header-icon{width:40px!important;height:40px!important;flex-basis:40px!important}.mobile-header-actions{gap:6px!important}}
 
 @media(min-width:761px){.mobile-header-actions{display:none!important}.notification-popover{display:none!important}}
+
+
+/* Bottom navigation: slimmer selected state, consistent with the anime dock. */
+@media(max-width:760px){
+ .anime-bottom-nav .bottom-nav-item.is-active{
+  background:radial-gradient(ellipse at 50% 48%,rgba(255,43,82,.22),rgba(155,19,56,.08) 72%)!important;
+  border-color:rgba(255,76,115,.16)!important;
+  box-shadow:0 0 7px rgba(255,31,79,.13),inset 0 0 5px rgba(255,54,99,.06)!important;
+ }
+ .anime-bottom-nav .bottom-nav-item.is-active .bottom-nav-icon svg{
+  filter:none!important;
+ }
+ .anime-bottom-nav .bottom-nav-item.is-active:after{
+  bottom:4px!important;width:15px!important;height:2px!important;
+  box-shadow:0 0 4px rgba(255,66,107,.45)!important;
+ }
+ .anime-bottom-nav .bottom-nav-item:active{
+  transform:scale(.98)!important;
+  background:rgba(255,255,255,.045)!important;
+ }
+}
