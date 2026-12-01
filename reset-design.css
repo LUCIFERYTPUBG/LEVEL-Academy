@@ -102,3 +102,8 @@ html body header.site-header .brand-full-logo{
  .anime-bottom-nav .bottom-nav-item.is-active{color:#fff!important;background:radial-gradient(ellipse at 50% 45%,rgba(255,43,82,.58),rgba(155,19,56,.24) 72%)!important;border-color:rgba(255,76,115,.3)!important;box-shadow:0 0 18px #ff1f4f59,inset 0 0 14px #ff366329!important}
  .anime-bottom-nav .bottom-nav-item.is-active:after{content:"";position:absolute;bottom:3px;width:22px;height:2px;border-radius:3px;background:#fff;box-shadow:0 0 9px #ff426b,0 0 15px #ff426b}
 }
+
+/* Keep the bottom dock mobile-only and respect hidden notification state. */
+.anime-bottom-nav{display:none!important}
+.notification-popover[hidden]{display:none!important}
+@media(max-width:760px){.anime-bottom-nav{display:flex!important}}
