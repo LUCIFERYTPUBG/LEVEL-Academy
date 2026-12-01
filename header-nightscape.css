@@ -92,3 +92,27 @@
 .site-header .desktop-signup{background:linear-gradient(115deg,#4f46e5,#8b5cf6)!important;border-color:rgba(190,174,255,.72)!important;box-shadow:0 0 24px rgba(102,91,255,.3)!important}
 .site-header .nav-links a.active:after{background:linear-gradient(90deg,#60a5fa,#c084fc)!important;box-shadow:0 0 14px #8b7cff!important}
 @media(max-width:760px){.site-header{background:linear-gradient(180deg,#05091b,#081536 65%,#111d50)!important}.site-header::after{height:24px!important}}
+
+
+/* Header artwork: use the separately uploaded desktop/mobile anime panoramas */
+.site-header{
+  background-color:#07112f!important;
+  background-image:linear-gradient(90deg,rgba(4,8,28,.32),rgba(4,8,28,.08) 52%,rgba(4,8,28,.22)),url("assets/LEVEL-header-desktop.png")!important;
+  background-position:center center!important;
+  background-size:cover!important;
+  background-repeat:no-repeat!important;
+}
+.site-header::before{
+  background:linear-gradient(180deg,rgba(3,7,24,.12),rgba(3,7,24,.05) 60%,rgba(3,7,24,.28))!important;
+}
+.site-header::after{
+  background:linear-gradient(90deg,rgba(3,7,24,.04),rgba(3,7,24,.1))!important;
+  opacity:1!important;
+}
+@media(max-width:760px){
+  .site-header{
+    background-image:linear-gradient(90deg,rgba(4,8,28,.3),rgba(4,8,28,.08) 55%,rgba(4,8,28,.22)),url("assets/LEVEL-header-mobile.png")!important;
+    background-position:center center!important;
+    background-size:cover!important;
+  }
+}
