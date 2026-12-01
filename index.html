@@ -22,10 +22,13 @@
 <div class="desktop-auth">
 <a class="login" href="auth.html?mode=login"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>Kirish</a>
 <a class="signup" href="auth.html?mode=register">Ro‘yxatdan o‘tish <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
+</div><div class="mobile-header-actions">
+<button class="header-icon notification-toggle" id="notificationToggle" type="button" aria-label="Bildirishnomalar" aria-expanded="false">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><span class="notification-dot"></span></button>
+<a class="header-icon profile-link" href="auth.html?mode=login" aria-label="Profilga kirish"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a>
 </div>
-<button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
-</div>
-</header>
+<div class="notification-popover" id="notificationPopover" hidden><strong>Bildirishnomalar</strong><p>Hozircha yangi bildirishnoma yo‘q.</p></div>
+</div></header>
 <main id="top">
 <section class="hero section-wrap">
 <div class="hero-copy">
