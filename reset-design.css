@@ -53,3 +53,24 @@ body *::before,body *::after{background:none!important;box-shadow:none!important
 .site-header .desktop-signup,.account-dropdown,.button,.button-primary,.button-ghost{
   background-color:#202020!important;
 }
+
+/* Final header reset: remove desktop/mobile panorama artwork completely */
+html body header.site-header{
+  background:#202020!important;
+  background-color:#202020!important;
+  background-image:none!important;
+  border:0!important;
+  border-bottom:1px solid #3a3a3a!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+html body header.site-header::before,
+html body header.site-header::after{
+  content:none!important;
+  display:none!important;
+  background:none!important;
+  background-image:none!important;
+}
+html body header.site-header .brand-full-logo{
+  display:block!important;
+}
