@@ -98,3 +98,90 @@ button{font:inherit}
 @media(max-width:1050px){.site-header{width:calc(100% - 32px);padding:14px 16px}.brand-full-logo{width:145px}.nav-links{gap:18px}.nav-links a{font-size:12px}.hero{gap:30px}.hero-art{min-height:310px}.hero-orb{width:160px;height:160px}.hero-art-label{top:195px}.course-card{padding:16px}.course-card h3{font-size:18px}.feature-section,.about{gap:38px}}
 @media(max-width:760px){.section-wrap{width:calc(100% - 32px)}.site-header{top:8px;margin-top:8px;width:calc(100% - 20px);padding:12px 14px;border-radius:18px;gap:12px}.brand-full-logo{width:128px;max-height:42px}.desktop-auth{display:none}.mobile-account{display:block;position:relative}.account-toggle{display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:16px;background:var(--panel2);color:var(--text);padding:10px 11px;font-size:12px;font-weight:600}.account-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.account-toggle i{font-style:normal;color:var(--muted)}.account-dropdown{position:absolute;right:0;top:calc(100% + 10px);width:240px;padding:8px;border:1px solid var(--line);border-radius:16px;background:#0e1329;box-shadow:0 18px 42px #0008}.account-dropdown[hidden]{display:none}.account-dropdown a{display:flex;gap:10px;align-items:center;padding:12px;border-radius:12px}.account-dropdown a:hover{background:var(--panel2)}.account-option-icon{width:30px;height:30px;display:grid;place-items:center;color:var(--cyan);background:#172044;border-radius:10px}.account-option-icon svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.account-option-copy b,.account-option-copy small{display:block}.account-option-copy b{font-size:12px}.account-option-copy small{margin-top:4px;color:var(--muted);font-size:10px}.menu-toggle{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:15px;background:var(--panel2);color:var(--text);font-size:21px;cursor:pointer}.nav-links{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;padding:10px 14px;border:1px solid var(--line);border-radius:18px;background:#0e1329;box-shadow:0 18px 42px #0008;flex-direction:column;gap:0;align-items:stretch}.nav-links.open{display:flex}.nav-links a{padding:14px 10px;border-bottom:1px solid #252d50;font-size:14px}.nav-links a:last-child{border-bottom:0}.nav-links a.active:after{display:none}.hero{grid-template-columns:1fr;gap:28px;padding:52px 6px 38px}.hero h1{font-size:clamp(38px,10vw,52px);margin:22px 0 16px}.hero-text{font-size:15px;line-height:1.8}.hero-art{min-height:260px;border-radius:24px}.hero-orb{width:132px;height:132px;top:34px}.hero-art:before{width:250px;height:250px}.hero-art:after{width:190px;height:190px}.hero-art-label{top:158px}.hero-art-label strong{font-size:32px}.hero-buttons{gap:10px}.button{padding:14px 16px;font-size:12px;border-radius:13px}.stats{width:calc(100% - 32px);grid-template-columns:repeat(2,1fr);gap:8px;padding:12px 8px;border-radius:18px}.stat{justify-content:flex-start;padding:10px 8px;gap:10px}.stat-symbol{font-size:20px}.stat small{font-size:10px}.courses{padding-top:66px}.section-heading{align-items:flex-end;margin-bottom:20px}.section-heading h2{font-size:30px}.section-heading .text-link{font-size:11px;gap:5px}.course-grid{grid-template-columns:1fr;gap:14px}.course-card{padding:18px}.course-art{height:145px}.course-card h3{font-size:21px}.course-card p{font-size:13px}.feature-section{grid-template-columns:1fr;gap:24px;padding:78px 6px 65px}.feature-heading h2{font-size:34px}.feature-heading>p:last-child{font-size:14px}.feature-list article{padding:18px 0}.about{grid-template-columns:1fr;gap:28px;padding:48px 6px 70px}.about-art{height:260px}.about-copy h2{font-size:34px}.about-copy>p:not(.section-kicker){font-size:14px}.cta{padding:38px 18px;margin-bottom:54px;border-radius:22px}.cta-brand-pill{margin-bottom:24px}.cta h2{font-size:35px}.cta-description{font-size:13px}.cta-desktop-break{display:none}.cta-benefits{gap:14px 20px;font-size:11px}.footer{grid-template-columns:1fr;gap:20px;padding:25px 0 28px}.footer-brand .brand-full-logo{width:126px}.footer-nav{gap:18px}.footer-socials{gap:8px}.copyright{grid-column:auto;line-height:1.6}}
 @media(max-width:380px){.brand-full-logo{width:108px}.account-toggle{padding:9px 8px}.account-label{display:none}.hero-buttons .button{flex:1}.section-heading h2{font-size:26px}.section-heading .text-link{font-size:10px}.course-card{padding:15px}}
+
+
+/* MOBILE ANIME HEADER — desktop layout intentionally unchanged */
+.mobile-nav-auth{display:none}
+@media(max-width:760px){
+ .site-header{
+  position:sticky!important;top:8px!important;z-index:100!important;
+  width:calc(100% - 20px)!important;margin:8px auto 0!important;
+  min-height:78px!important;padding:10px 12px!important;gap:10px!important;
+  border:1px solid rgba(112,126,226,.72)!important;
+  border-bottom-color:rgba(255,52,91,.92)!important;
+  border-radius:24px!important;overflow:visible!important;isolation:isolate!important;
+  background:
+   linear-gradient(90deg,rgba(5,10,29,.96) 0%,rgba(7,13,35,.78) 55%,rgba(5,10,29,.82) 100%),
+   url("assets/level_academy_learning_anime_bg.png") 64% 46%/cover no-repeat!important;
+  box-shadow:0 8px 28px rgba(0,0,0,.38),0 0 22px rgba(64,90,255,.10),
+   inset 0 1px 0 rgba(255,255,255,.08)!important;
+  backdrop-filter:blur(18px)!important;
+ }
+ .site-header:after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
+  background:linear-gradient(115deg,transparent 0%,rgba(255,44,91,.08) 55%,rgba(77,119,255,.10) 100%);
+ }
+ .site-header .brand{max-width:calc(100% - 62px)!important;min-width:0!important;flex:1 1 auto!important}
+ .site-header .brand-full-logo{width:clamp(90px,28vw,118px)!important;max-height:48px!important}
+ .site-header .nav-actions{display:flex!important;align-items:center!important;gap:0!important;flex:0 0 auto!important}
+ .site-header .desktop-auth,.site-header .mobile-account{display:none!important}
+ .site-header .menu-toggle{
+  display:grid!important;place-items:center!important;flex:0 0 48px!important;
+  width:48px!important;height:48px!important;padding:0!important;
+  border:1px solid rgba(105,125,225,.72)!important;border-bottom-color:rgba(255,55,99,.8)!important;
+  border-radius:17px!important;background:linear-gradient(145deg,rgba(22,29,63,.96),rgba(8,12,31,.96))!important;
+  color:#f5f7ff!important;font-size:23px!important;line-height:1!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 5px 16px rgba(0,0,0,.28)!important;
+  text-shadow:0 0 12px rgba(130,139,255,.35)!important;
+ }
+ .site-header .menu-toggle:active{transform:scale(.95)!important}
+ .site-header .nav-links{
+  display:none!important;position:absolute!important;top:calc(100% + 10px)!important;
+  left:0!important;right:0!important;width:100%!important;max-height:calc(100dvh - 105px)!important;
+  overflow-y:auto!important;flex-direction:column!important;align-items:stretch!important;
+  gap:0!important;padding:12px!important;margin:0!important;
+  border:1px solid rgba(102,119,222,.78)!important;
+  border-bottom-color:rgba(255,53,95,.9)!important;border-radius:22px!important;
+  background:
+   linear-gradient(115deg,rgba(5,10,28,.97),rgba(8,14,37,.91)),
+   url("assets/level_academy_learning_anime_bg.png") 75% bottom/cover no-repeat!important;
+  box-shadow:0 20px 45px rgba(0,0,0,.55),0 0 24px rgba(68,80,255,.12)!important;
+  backdrop-filter:blur(22px)!important;
+ }
+ .site-header .nav-links.open{display:flex!important}
+ .site-header .nav-links a{
+  display:flex!important;align-items:center!important;width:100%!important;
+  margin:0!important;padding:15px 13px!important;text-align:left!important;
+  border-bottom:1px solid rgba(106,122,206,.20)!important;
+  border-radius:12px!important;color:#eaf0ff!important;
+  font-size:14px!important;font-weight:600!important;line-height:1.3!important;
+  white-space:normal!important;
+ }
+ .site-header .nav-links a.active{
+  color:#fff!important;background:linear-gradient(90deg,rgba(110,51,244,.42),rgba(230,42,125,.13))!important;
+  box-shadow:inset 3px 0 0 #8a5cff,0 0 16px rgba(101,67,255,.10)!important;
+ }
+ .site-header .nav-links a:after{display:none!important}
+ .site-header .mobile-nav-auth{
+  display:grid!important;grid-template-columns:1fr 1.35fr!important;gap:9px!important;
+  padding:12px 0 2px!important;
+ }
+ .site-header .mobile-nav-auth a{
+  display:flex!important;justify-content:center!important;align-items:center!important;
+  min-height:44px!important;padding:10px!important;border:1px solid rgba(110,126,223,.55)!important;
+  border-radius:14px!important;background:rgba(20,27,59,.78)!important;
+  color:#f5f7ff!important;font-size:12px!important;font-weight:700!important;text-align:center!important;
+ }
+ .site-header .mobile-nav-auth a:last-child{
+  border-color:rgba(255,73,131,.72)!important;
+  background:linear-gradient(115deg,#a9144c,#ed326d)!important;
+  box-shadow:0 5px 18px rgba(225,35,105,.22)!important;
+ }
+}
+@media(max-width:380px){
+ .site-header{padding:9px 10px!important;min-height:72px!important}
+ .site-header .brand-full-logo{width:86px!important;max-height:43px!important}
+ .site-header .menu-toggle{flex-basis:44px!important;width:44px!important;height:44px!important;border-radius:15px!important}
+ .site-header .nav-links{padding:10px!important}
+ .site-header .nav-links a{padding:13px 10px!important}
+}
