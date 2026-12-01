@@ -37,3 +37,35 @@ if(accountToggle&&accountDropdown){
  });
  accountDropdown.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>setAccountMenu(false)));
 }
+
+// Mobile bottom navigation: keep the highlighted destination in sync with scroll.
+const bottomNav=document.querySelector(".anime-bottom-nav");
+if(bottomNav){
+ const bottomItems=[...bottomNav.querySelectorAll(".bottom-nav-item")];
+ const setBottomActive=item=>{
+  bottomItems.forEach(link=>{
+   const active=link===item;
+   link.classList.toggle("is-active",active);
+   if(active)link.setAttribute("aria-current","page");
+   else link.removeAttribute("aria-current");
+  });
+ };
+ bottomItems.forEach(item=>{
+  item.addEventListener("click",()=>{
+   const sectionId=item.dataset.navSection;
+   if(sectionId)setBottomActive(item);
+  });
+ });
+ const sections=["top","courses","features","start","about"]
+  .map(id=>document.getElementById(id)).filter(Boolean);
+ if("IntersectionObserver" in window){
+  const observer=new IntersectionObserver(entries=>{
+   const visible=entries.filter(entry=>entry.isIntersecting)
+    .sort((a,b)=>b.intersectionRatio-a.intersectionRatio);
+   if(!visible.length)return;
+   const active=bottomItems.find(item=>item.dataset.navSection===visible[0].target.id);
+   if(active)setBottomActive(active);
+  },{rootMargin:"-20% 0px -55% 0px",threshold:[0,.15,.35,.6]});
+  sections.forEach(section=>observer.observe(section));
+ }
+}
