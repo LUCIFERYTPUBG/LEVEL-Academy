@@ -38,7 +38,7 @@ if(accountToggle&&accountDropdown){
  accountDropdown.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>setAccountMenu(false)));
 }
 
-// Mobile bottom navigation: keep the highlighted destination in sync with scroll.
+// Mobile bottom navigation: real section navigation and accurate active state.
 const bottomNav=document.querySelector(".anime-bottom-nav");
 if(bottomNav){
  const bottomItems=[...bottomNav.querySelectorAll(".bottom-nav-item")];
@@ -46,30 +46,55 @@ if(bottomNav){
   bottomItems.forEach(link=>{
    const active=link===item;
    link.classList.toggle("is-active",active);
-   if(active)link.setAttribute("aria-current","page");
+   if(active)link.setAttribute("aria-current",link.dataset.navPage?"page":"location");
    else link.removeAttribute("aria-current");
   });
  };
+ const findItemForSection=id=>bottomItems.find(item=>item.dataset.navSection===id);
+ const courseItem=bottomItems.find(item=>item.dataset.navPage==="courses");
+ const isCoursesPage=document.body.classList.contains("learning-page");
+ if(isCoursesPage&&courseItem)setBottomActive(courseItem);
+ else if(location.hash){
+  const hashId=decodeURIComponent(location.hash.slice(1));
+  const hashItem=findItemForSection(hashId);
+  if(hashItem)setBottomActive(hashItem);
+ }
+
  bottomItems.forEach(item=>{
-  item.addEventListener("click",()=>{
-   const sectionId=item.dataset.navSection;
-   if(sectionId)setBottomActive(item);
+  item.addEventListener("click",event=>{
+   const href=item.getAttribute("href");
+   if(!href)return;
+   const destination=new URL(href,location.href);
+   const samePage=destination.origin===location.origin&&destination.pathname===location.pathname;
+   if(!samePage||!destination.hash)return; // Let normal links navigate to other pages.
+   const target=document.getElementById(decodeURIComponent(destination.hash.slice(1)));
+   if(!target)return;
+   event.preventDefault();
+   setBottomActive(item);
+   if(location.hash!==destination.hash)history.replaceState(null,"",destination.hash);
+   target.scrollIntoView({behavior:"smooth",block:"start"});
   });
  });
- const sections=["top","courses","features","start","about"]
-  .map(id=>document.getElementById(id)).filter(Boolean);
- if("IntersectionObserver" in window){
-  const observer=new IntersectionObserver(entries=>{
-   const visible=entries.filter(entry=>entry.isIntersecting)
-    .sort((a,b)=>b.intersectionRatio-a.intersectionRatio);
-   if(!visible.length)return;
-   const active=bottomItems.find(item=>item.dataset.navSection===visible[0].target.id);
+
+ // Determine the active section from the viewport rather than stale observer entries.
+ if(!isCoursesPage){
+  const sectionIds=["top","courses","features","start","about"];
+  const sections=sectionIds.map(id=>document.getElementById(id)).filter(Boolean);
+  const updateActiveFromScroll=()=>{
+   const anchorY=Math.min(window.innerHeight*.42,240);
+   let current=sections[0];
+   for(const section of sections){
+    const rect=section.getBoundingClientRect();
+    if(rect.top<=anchorY&&rect.bottom>anchorY)current=section;
+   }
+   const active=findItemForSection(current?.id);
    if(active)setBottomActive(active);
-  },{rootMargin:"-20% 0px -55% 0px",threshold:[0,.15,.35,.6]});
-  sections.forEach(section=>observer.observe(section));
+  };
+  updateActiveFromScroll();
+  window.addEventListener("scroll",updateActiveFromScroll,{passive:true});
+  window.addEventListener("resize",updateActiveFromScroll);
  }
 }
-
 
 // Mobile header: notification panel and round profile shortcut.
 const notificationToggle=document.getElementById("notificationToggle");
