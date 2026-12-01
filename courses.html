@@ -15,8 +15,12 @@
 <header class="site-header learning-header">
 <a class="brand" href="index.html" aria-label="LEVEL Academy bosh sahifa"><img src="assets/level-academy-logo-white.svg" alt="LEVEL Academy" class="brand-full-logo"></a>
 <nav class="nav-links learning-nav"><a href="index.html">Bosh sahifa</a><a class="active" href="courses.html">Kurslar</a><a href="index.html#features">Imkoniyatlar</a></nav>
-<div class="nav-actions"><a class="button button-primary learning-header-cta" href="#courseList">Kursni tanlash <span class="arrow">↗</span></a><button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish">☰</button></div>
-</header>
+<div class="nav-actions"><a class="button button-primary learning-header-cta" href="#courseList">Kursni tanlash <span class="arrow">↗</span></a><div class="mobile-header-actions">
+<button class="header-icon notification-toggle" id="notificationToggle" type="button" aria-label="Bildirishnomalar" aria-expanded="false">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><span class="notification-dot"></span></button>
+<a class="header-icon profile-link" href="auth.html?mode=login" aria-label="Profilga kirish"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a>
+</div>
+<div class="notification-popover" id="notificationPopover" hidden><strong>Bildirishnomalar</strong><p>Hozircha yangi bildirishnoma yo‘q.</p></div></div></header>
 <main class="learning-main">
 <section class="learning-intro section-wrap">
 <div class="eyebrow"><span class="eyebrow-dot"></span> LEVEL ACADEMY · TA’LIM MARKAZI</div>
@@ -47,4 +51,12 @@
 </main>
 <footer class="footer section-wrap learning-footer"><a class="brand footer-brand" href="index.html"><img src="assets/level-academy-logo-white.svg" alt="LEVEL Academy" class="brand-full-logo"><span class="footer-brand-divider"></span><span class="footer-brand-slogan"><span>Imkoniyatlar</span> <em>bir manzilda.</em></span></a><nav class="footer-nav"><a href="index.html#courses">Kurslar</a><a href="index.html#about">Haqida</a><a href="index.html#features">Yordam</a><a href="index.html#start">Aloqa</a></nav><span class="copyright">© <span id="year"></span> LEVEL Academy. Barcha huquqlar himoyalangan.</span></footer>
 <script src="courses.js?v=20261201-course-stage2"></script>
+<nav class="anime-bottom-nav" aria-label="Mobil navigatsiya">
+<a class="bottom-nav-item" href="index.html#top" data-nav-section="top" aria-label="Bosh sahifa"><span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/></svg></span><span class="bottom-nav-label">Bosh sahifa</span></a>
+<a class="bottom-nav-item is-active" href="courses.html" data-nav-page="courses" aria-label="Kurslar" aria-current="page"><span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-5 10 5-10 5z"/><path d="M6 10v6c3.5 3 8.5 3 12 0v-6M22 8v7"/></svg></span><span class="bottom-nav-label">Kurslar</span></a>
+<a class="bottom-nav-item" href="index.html#features" data-nav-section="features" aria-label="Platforma"><span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></svg></span><span class="bottom-nav-label">Platforma</span></a>
+<a class="bottom-nav-item" href="index.html#start" data-nav-section="start" aria-label="Imkoniyatlar"><span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.9 6.1L22 9l-5 4.8 1.2 7.2L12 17.5 5.8 21l1.2-7.2L2 9l7.1-.9z"/></svg></span><span class="bottom-nav-label">Imkoniyatlar</span></a>
+<a class="bottom-nav-item" href="index.html#about" data-nav-section="about" aria-label="Haqida"><span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 10.5v6M12 7.2h.01"/></svg></span><span class="bottom-nav-label">Haqida</span></a>
+</nav>
+<script src="script.js?v=20261201-mobile-profile-nav"></script>
 </body></html>
